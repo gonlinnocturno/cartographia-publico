@@ -1,0 +1,45 @@
+{
+  "schema": "cartographia.mesh-report/2",
+  "name": "CH_Plants_8471",
+  "category": "plants",
+  "seed": 9077,
+  "voxel_mm": 1.0,
+  "source_elements": 46,
+  "vertices": 2714,
+  "triangles": 5424,
+  "dimensions_mm": {
+    "width": 31.016826629638672,
+    "depth": 27.0,
+    "height": 8.013015747070312
+  },
+  "target_bounds_mm": {
+    "width": 32,
+    "depth": 28,
+    "height": 18
+  },
+  "components": 1,
+  "watertight": true,
+  "winding_consistent": true,
+  "volume_mm3": 1497.3674477087882,
+  "bounds_ok": true,
+  "exports": [
+    {
+      "format": "stl",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/plants/CH_Plants_8471.stl",
+      "bytes": 271284
+    },
+    {
+      "format": "obj",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/plants/CH_Plants_8471.obj",
+      "bytes": 184588
+    },
+    {
+      "format": "glb",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/plants/CH_Plants_8471.glb",
+      "bytes": 98404
+    }
+  ]
+}

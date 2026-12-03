@@ -1,0 +1,65 @@
+{
+  "schema": "cartographia.mesh-report/2",
+  "name": "CH_RockFormation_8471",
+  "category": "rock_formation",
+  "seed": 8572,
+  "voxel_mm": 0.35,
+  "source_elements": 14,
+  "vertices": 23824,
+  "triangles": 47644,
+  "dimensions_mm": {
+    "width": 31.50682830810547,
+    "depth": 27.66966438293457,
+    "height": 14.853813961148262
+  },
+  "target_bounds_mm": {
+    "width": 32,
+    "depth": 28,
+    "height": 24
+  },
+  "components": 1,
+  "watertight": true,
+  "winding_consistent": true,
+  "volume_mm3": 2831.9406540478103,
+  "bounds_ok": true,
+  "exports": [
+    {
+      "format": "stl",
+      "ok": true,
+      "path": "build/rock_formation_035/CH_RockFormation_8471.stl",
+      "bytes": 2382284
+    },
+    {
+      "format": "obj",
+      "ok": true,
+      "path": "build/rock_formation_035/CH_RockFormation_8471.obj",
+      "bytes": 1754818
+    },
+    {
+      "format": "glb",
+      "ok": true,
+      "path": "build/rock_formation_035/CH_RockFormation_8471.glb",
+      "bytes": 858412
+    }
+  ],
+  "plan_path": "build/rock_formation_035/CH_RockFormation_8471_plan.json",
+  "independent_validation": {
+    "tool": "trimesh 4.12.2",
+    "load_process": true,
+    "vertices": 23824,
+    "triangles": 47644,
+    "components": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume_mm3": 2831.940688235596,
+    "dimensions_mm": [
+      31.50682830810547,
+      27.66966438293457,
+      14.853814125061035
+    ],
+    "bounds_mm": [
+      [-15.824999809265137, -13.832549095153809, 0.0],
+      [15.681828498840332, 13.837115287780762, 14.853814125061035]
+    ]
+  }
+}

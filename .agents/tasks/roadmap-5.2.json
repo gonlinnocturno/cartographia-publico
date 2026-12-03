@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "task_id": "roadmap-5.2",
+  "phase": "5.2",
+  "title": "Workers DCC: capacidades, timeouts, aislamiento y contratos verificables",
+  "owner": "sol",
+  "reviewer": "devsecops-guardian",
+  "base_branch": "main",
+  "branch": "codex/roadmap-5-2-dcc-workers",
+  "worktree": {"path": "../cartographia_worktrees/roadmap-5-2"},
+  "scope": [
+    "orchestrator/workers/", "orchestrator/app.py", "tests/test_dcc_workers.py",
+    ".agents/tasks/roadmap-5.2.json", ".agents/tasks/roadmap-5.3.json",
+    ".agents/tasks/queue.json", "docs/ROADMAP.md", "docs/TRASPASOS.md",
+    "CHANGELOG.md"
+  ],
+  "judge": [
+    ".venv\\Scripts\\python.exe tools/session_check.py --geometry",
+    ".venv\\Scripts\\python.exe -m unittest discover -s tests"
+  ],
+  "artifacts": ["worker capability contract", "timeout/cancellation evidence", "test output", "session gate output"],
+  "status": "done",
+  "agents": {
+    "sol": "active writer", "claude-code": "standby", "kimi": "standby",
+    "devsecops-guardian": "read-only reviewer"
+  }
+}

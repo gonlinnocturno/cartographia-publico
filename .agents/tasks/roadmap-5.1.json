@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "task_id": "roadmap-5.1",
+  "phase": "5.1",
+  "title": "Backend persistente: SQLite, estados, cancelación/reintentos y tests",
+  "owner": "sol",
+  "reviewer": "devsecops-guardian",
+  "base_branch": "main",
+  "branch": "codex/roadmap-5-1-backend",
+  "worktree": {"path": "../cartographia_worktrees/roadmap-5-1"},
+  "scope": [
+    "orchestrator/store.py", "orchestrator/app.py", "orchestrator/README.md",
+    "tests/test_orchestrator_store.py", "tests/test_orchestrator_api.py",
+    ".agents/tasks/roadmap-5.1.json", ".agents/tasks/queue.json",
+    ".agents/tasks/roadmap-7.3.json", ".agents/tasks/roadmap-5.2.json",
+    "docs/ROADMAP.md", "docs/TRASPASOS.md", "CODEX_HANDOFF.md", "CHANGELOG.md"
+  ],
+  "judge": [
+    ".venv\\Scripts\\python.exe tools/session_check.py --geometry",
+    ".venv\\Scripts\\python.exe -m unittest discover -s tests"
+  ],
+  "artifacts": ["SQLite schema", "state/event history", "restart recovery", "test output", "session gate output"],
+  "status": "done",
+  "agents": {
+    "sol": "active writer", "claude-code": "standby", "kimi": "standby",
+    "devsecops-guardian": "read-only reviewer"
+  }
+}

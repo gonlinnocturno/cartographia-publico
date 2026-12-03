@@ -1,0 +1,42 @@
+{
+  "schema": "cartographia.recipe/2",
+  "name": "CH_Terrain_8471",
+  "category": "terrain",
+  "seed": 8774,
+  "bounds_mm": {
+    "width": 32,
+    "depth": 32,
+    "height": 6
+  },
+  "rules": {
+    "style": "cracked_desert",
+    "amplitude_mm": 2.1,
+    "feature_mm": 5.5,
+    "crack_count": 7
+  },
+  "surface": {
+    "medium_detail_mm": 0.1,
+    "micro_detail_mm": 0.03
+  },
+  "finish": {
+    "voxel_mm": 0.65,
+    "base_thickness_mm": 1.0,
+    "medium_detail_mm": 0.14,
+    "micro_detail_mm": 0.04,
+    "detail_scale_mm": 2.4,
+    "micro_scale_mm": 0.8,
+    "flat_bottom": true,
+    "single_shell": true,
+    "max_triangles": 600000,
+    "morphology_close": 1
+  },
+  "output": {
+    "directory": "build/terrain",
+    "formats": [
+      "stl",
+      "obj",
+      "glb",
+      "plan"
+    ]
+  }
+}

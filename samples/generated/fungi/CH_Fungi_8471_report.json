@@ -1,0 +1,45 @@
+{
+  "schema": "cartographia.mesh-report/2",
+  "name": "CH_Fungi_8471",
+  "category": "fungi",
+  "seed": 8976,
+  "voxel_mm": 1.0,
+  "source_elements": 13,
+  "vertices": 3442,
+  "triangles": 6888,
+  "dimensions_mm": {
+    "width": 31.042489051818848,
+    "depth": 27.008731842041016,
+    "height": 16.02216339111328
+  },
+  "target_bounds_mm": {
+    "width": 32,
+    "depth": 28,
+    "height": 24
+  },
+  "components": 1,
+  "watertight": true,
+  "winding_consistent": true,
+  "volume_mm3": 1914.1083030948819,
+  "bounds_ok": true,
+  "exports": [
+    {
+      "format": "stl",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/fungi/CH_Fungi_8471.stl",
+      "bytes": 344484
+    },
+    {
+      "format": "obj",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/fungi/CH_Fungi_8471.obj",
+      "bytes": 236585
+    },
+    {
+      "format": "glb",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/fungi/CH_Fungi_8471.glb",
+      "bytes": 124736
+    }
+  ]
+}

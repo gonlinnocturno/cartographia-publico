@@ -1,0 +1,35 @@
+# Propiedad de las rutas que definen seguridad y permisos.
+#
+# Desde la decision del usuario de 2026-08-07 (ADR-0006) este archivo NO exige
+# revision para fusionar: la fusion depende solo de `gate` y `security`. Queda
+# como declaracion de propiedad y aviso automatico de revision, y
+# `tests/test_devsecops_assignment.py` impide que se quede obsoleto respecto a
+# la lista de rutas sensibles. La proteccion efectiva de estas rutas son los
+# tests de invariantes (que el gate exige por nombre), `tools/guard_writer.py`
+# para los escritores subagente y la auditoria del guardian DevSecOps.
+#
+# Motivo: sin tests, un PR podria debilitar los permisos del propio auditor
+# (por ejemplo anadiendo Bash a su frontmatter). Hallazgo del guardian, 2026-08-07.
+
+# CI/CD y su cadena de suministro
+/.github/                     @gonlinnocturno
+/requirements.in              @gonlinnocturno
+/requirements-ci.in           @gonlinnocturno
+/requirements.lock            @gonlinnocturno
+/requirements-ci.lock         @gonlinnocturno
+
+# Definición y permisos de agentes
+/.claude/                     @gonlinnocturno
+/.agents/                     @gonlinnocturno
+/tools/model_behavior.py      @gonlinnocturno
+/tools/agent_coordinator.py   @gonlinnocturno
+/tools/agent_reactions.py     @gonlinnocturno
+/tools/agent_frontmatter.py   @gonlinnocturno
+/tools/session_check.py       @gonlinnocturno
+/tools/guard_writer.py        @gonlinnocturno
+/tests/test_claude_only_flow.py @gonlinnocturno
+/tests/test_guard_writer.py   @gonlinnocturno
+
+# Contrato de proceso entre IAs
+/AGENTS.md                    @gonlinnocturno
+/CLAUDE.md                    @gonlinnocturno

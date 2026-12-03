@@ -1,0 +1,490 @@
+{
+  "schema": "cartographia.technology-examples/1",
+  "houdini_version": "22.0.368",
+  "voxel_mm": 0.35,
+  "example_count": 24,
+  "category_count": 12,
+  "elapsed_seconds": 41.704,
+  "examples": [
+    {
+      "category": "rock_formation",
+      "variant": 1,
+      "seed": 1103,
+      "builder": "rock",
+      "technology": "Houdini VDB + Mountain",
+      "algorithm": "unión implícita de masas, erosión geométrica multioctava y cierre SDF",
+      "filename": "rock_formation__v01.stl",
+      "stl": "build/technology_examples/rock_formation__v01.stl",
+      "voxel_mm": 0.35,
+      "elapsed_seconds": 1.258,
+      "bytes": 6983929,
+      "houdini_points": 12092,
+      "houdini_primitives": 13721,
+      "houdini_dimensions_mm": [
+        29.98216438293457,
+        25.99488067626953,
+        14.079334259033203
+      ]
+    },
+    {
+      "category": "rock_formation",
+      "variant": 2,
+      "seed": 1109,
+      "builder": "rock",
+      "technology": "Houdini VDB + Mountain",
+      "algorithm": "unión implícita de masas, erosión geométrica multioctava y cierre SDF",
+      "filename": "rock_formation__v02.stl",
+      "stl": "build/technology_examples/rock_formation__v02.stl",
+      "voxel_mm": 0.35,
+      "elapsed_seconds": 1.888,
+      "bytes": 6770865,
+      "houdini_points": 11730,
+      "houdini_primitives": 13258,
+      "houdini_dimensions_mm": [
+        29.982172966003418,
+        25.994893074035645,
+        12.003361701965332
+      ]
+    },
+    {
+      "category": "temple_ruins",
+      "variant": 1,
+      "seed": 1201,
+      "builder": "temple",
+      "technology": "Houdini RBD Material Fracture (Concrete)",
+      "algorithm": "composición modular fracturada con el preset Concrete y reunida por VDB",
+      "filename": "temple_ruins__v01.stl",
+      "stl": "build/technology_examples/temple_ruins__v01.stl",
+      "voxel_mm": 0.35,
+      "elapsed_seconds": 4.882,
+      "bytes": 5091393,
+      "houdini_points": 8836,
+      "houdini_primitives": 10057,
+      "houdini_dimensions_mm": [
+        29.98216438293457,
+        25.99488067626953,
+        19.96853256225586
+      ]
+    },
+    {
+      "category": "temple_ruins",
+      "variant": 2,
+      "seed": 1213,
+      "builder": "temple",
+      "technology": "Houdini RBD Material Fracture (Concrete)",
+      "algorithm": "composición modular fracturada con el preset Concrete y reunida por VDB",
+      "filename": "temple_ruins__v02.stl",
+      "stl": "build/technology_examples/temple_ruins__v02.stl",
+      "voxel_mm": 0.35,
+      "elapsed_seconds": 3.769,
+      "bytes": 5074511,
+      "houdini_points": 8802,
+      "houdini_primitives": 9957,
+      "houdini_dimensions_mm": [
+        29.98216438293457,
+        25.99488067626953,
+        19.93572998046875
+      ]
+    },
+    {
+      "category": "terrain",
+      "variant": 1,
+      "seed": 1301,
+      "builder": "terrain",
+      "technology": "Houdini HeightField Erode",
+      "algorithm": "heightfield con ruido, erosión hidráulica, extrusión y conversión poligonal",
+      "filename": "terrain__v01.stl",
+      "stl": "build/technology_examples/terrain__v01.stl",
+      "voxel_mm": 0.35,
+      "elapsed_seconds": 5.637,
+      "bytes": 2325544,
+      "houdini_points": 4040,
+      "houdini_primitives": 4550,
+      "houdini_dimensions_mm": [
+        29.998929977416992,
+        25.994924545288086,
+        4.223381996154785
+      ]
+    },
+    {
+      "category": "terrain",
+      "variant": 2,
+      "seed": 1307,
+      "builder": "terrain",
+      "technology": "Houdini HeightField Erode",
+      "algorithm": "heightfield con ruido, erosión hidráulica, extrusión y conversión poligonal",
+      "filename": "terrain__v02.stl",
+      "stl": "build/technology_examples/terrain__v02.stl",
+      "voxel_mm": 0.35,
+      "elapsed_seconds": 6.438,
+      "bytes": 2676774,
+      "houdini_points": 4649,
+      "houdini_primitives": 5300,
+      "houdini_dimensions_mm": [
+        29.998899459838867,
+        25.994924545288086,
+        4.738548278808594
+      ]
+    },
+    {
+      "category": "roots",
+      "variant": 1,
+      "seed": 1409,
+      "builder": "roots",
+      "technology": "Houdini L-system + VDB",
+      "algorithm": "reescritura ramificada horizontal, tubos variables y unión implícita",
+      "filename": "roots__v01.stl",
+      "stl": "build/technology_examples/roots__v01.stl",
+      "voxel_mm": 0.35,
+      "elapsed_seconds": 0.434,
+      "bytes": 2459581,
+      "houdini_points": 4283,
+      "houdini_primitives": 4705,
+      "houdini_dimensions_mm": [
+        29.98216438293457,
+        25.99488067626953,
+        10.574478149414062
+      ]
+    },
+    {
+      "category": "roots",
+      "variant": 2,
+      "seed": 1423,
+      "builder": "roots",
+      "technology": "Houdini L-system + VDB",
+      "algorithm": "reescritura ramificada horizontal, tubos variables y unión implícita",
+      "filename": "roots__v02.stl",
+      "stl": "build/technology_examples/roots__v02.stl",
+      "voxel_mm": 0.35,
+      "elapsed_seconds": 0.407,
+      "bytes": 2469764,
+      "houdini_points": 4282,
+      "houdini_primitives": 4704,
+      "houdini_dimensions_mm": [
+        29.98216438293457,
+        25.99488067626953,
+        10.55302906036377
+      ]
+    },
+    {
+      "category": "fungi",
+      "variant": 1,
+      "seed": 1511,
+      "builder": "fungi",
+      "technology": "Houdini Copy to Points + VDB",
+      "algorithm": "maestra paramétrica de seta distribuida por puntos con escala determinista",
+      "filename": "fungi__v01.stl",
+      "stl": "build/technology_examples/fungi__v01.stl",
+      "voxel_mm": 0.35,
+      "elapsed_seconds": 0.607,
+      "bytes": 4191028,
+      "houdini_points": 7263,
+      "houdini_primitives": 7978,
+      "houdini_dimensions_mm": [
+        29.98216438293457,
+        25.99488067626953,
+        8.15787410736084
+      ]
+    },
+    {
+      "category": "fungi",
+      "variant": 2,
+      "seed": 1523,
+      "builder": "fungi",
+      "technology": "Houdini Copy to Points + VDB",
+      "algorithm": "maestra paramétrica de seta distribuida por puntos con escala determinista",
+      "filename": "fungi__v02.stl",
+      "stl": "build/technology_examples/fungi__v02.stl",
+      "voxel_mm": 0.35,
+      "elapsed_seconds": 0.496,
+      "bytes": 3655602,
+      "houdini_points": 6331,
+      "houdini_primitives": 6936,
+      "houdini_dimensions_mm": [
+        29.98216438293457,
+        25.99488067626953,
+        6.9124016761779785
+      ]
+    },
+    {
+      "category": "plants",
+      "variant": 1,
+      "seed": 1601,
+      "builder": "plants",
+      "technology": "Houdini L-system",
+      "algorithm": "reescritura botánica tubular con ramificación y variación angular",
+      "filename": "plants__v01.stl",
+      "stl": "build/technology_examples/plants__v01.stl",
+      "voxel_mm": 0.35,
+      "elapsed_seconds": 0.324,
+      "bytes": 1739222,
+      "houdini_points": 3489,
+      "houdini_primitives": 3392,
+      "houdini_dimensions_mm": [
+        29.98216438293457,
+        25.99488067626953,
+        12.611162185668945
+      ]
+    },
+    {
+      "category": "plants",
+      "variant": 2,
+      "seed": 1613,
+      "builder": "plants",
+      "technology": "Houdini L-system",
+      "algorithm": "reescritura botánica tubular con ramificación y variación angular",
+      "filename": "plants__v02.stl",
+      "stl": "build/technology_examples/plants__v02.stl",
+      "voxel_mm": 0.35,
+      "elapsed_seconds": 0.333,
+      "bytes": 1702435,
+      "houdini_points": 3469,
+      "houdini_primitives": 3328,
+      "houdini_dimensions_mm": [
+        29.98216438293457,
+        25.99488067626953,
+        11.909278869628906
+      ]
+    },
+    {
+      "category": "cactus",
+      "variant": 1,
+      "seed": 1709,
+      "builder": "cactus",
+      "technology": "Houdini curves/sweep + VDB",
+      "algorithm": "esqueleto paramétrico convertido con PolyWire y fusionado como sólido",
+      "filename": "cactus__v01.stl",
+      "stl": "build/technology_examples/cactus__v01.stl",
+      "voxel_mm": 0.35,
+      "elapsed_seconds": 0.515,
+      "bytes": 3375024,
+      "houdini_points": 5856,
+      "houdini_primitives": 6497,
+      "houdini_dimensions_mm": [
+        29.98216438293457,
+        25.99488067626953,
+        18.78807258605957
+      ]
+    },
+    {
+      "category": "cactus",
+      "variant": 2,
+      "seed": 1721,
+      "builder": "cactus",
+      "technology": "Houdini curves/sweep + VDB",
+      "algorithm": "esqueleto paramétrico convertido con PolyWire y fusionado como sólido",
+      "filename": "cactus__v02.stl",
+      "stl": "build/technology_examples/cactus__v02.stl",
+      "voxel_mm": 0.35,
+      "elapsed_seconds": 0.582,
+      "bytes": 3612482,
+      "houdini_points": 6268,
+      "houdini_primitives": 6950,
+      "houdini_dimensions_mm": [
+        29.98216438293457,
+        25.99488067626953,
+        20.287538528442383
+      ]
+    },
+    {
+      "category": "coral",
+      "variant": 1,
+      "seed": 1801,
+      "builder": "coral",
+      "technology": "Houdini L-system + VDB",
+      "algorithm": "crecimiento recursivo coralino, engrosado tubular y cierre implícito",
+      "filename": "coral__v01.stl",
+      "stl": "build/technology_examples/coral__v01.stl",
+      "voxel_mm": 0.35,
+      "elapsed_seconds": 0.642,
+      "bytes": 3593719,
+      "houdini_points": 6267,
+      "houdini_primitives": 6775,
+      "houdini_dimensions_mm": [
+        29.98216438293457,
+        25.99488067626953,
+        12.259015083312988
+      ]
+    },
+    {
+      "category": "coral",
+      "variant": 2,
+      "seed": 1811,
+      "builder": "coral",
+      "technology": "Houdini L-system + VDB",
+      "algorithm": "crecimiento recursivo coralino, engrosado tubular y cierre implícito",
+      "filename": "coral__v02.stl",
+      "stl": "build/technology_examples/coral__v02.stl",
+      "voxel_mm": 0.35,
+      "elapsed_seconds": 0.676,
+      "bytes": 4317158,
+      "houdini_points": 7599,
+      "houdini_primitives": 8014,
+      "houdini_dimensions_mm": [
+        29.98216438293457,
+        25.99488067626953,
+        12.627748489379883
+      ]
+    },
+    {
+      "category": "bones",
+      "variant": 1,
+      "seed": 1901,
+      "builder": "bones",
+      "technology": "Houdini procedural master composition",
+      "algorithm": "huesos paramétricos de diáfisis y epífisis compuestos sobre base",
+      "filename": "bones__v01.stl",
+      "stl": "build/technology_examples/bones__v01.stl",
+      "voxel_mm": 0.35,
+      "elapsed_seconds": 0.53,
+      "bytes": 3264587,
+      "houdini_points": 5657,
+      "houdini_primitives": 6339,
+      "houdini_dimensions_mm": [
+        29.98216438293457,
+        25.99488067626953,
+        3.171260356903076
+      ]
+    },
+    {
+      "category": "bones",
+      "variant": 2,
+      "seed": 1913,
+      "builder": "bones",
+      "technology": "Houdini procedural master composition",
+      "algorithm": "huesos paramétricos de diáfisis y epífisis compuestos sobre base",
+      "filename": "bones__v02.stl",
+      "stl": "build/technology_examples/bones__v02.stl",
+      "voxel_mm": 0.35,
+      "elapsed_seconds": 0.563,
+      "bytes": 3693834,
+      "houdini_points": 6404,
+      "houdini_primitives": 7115,
+      "houdini_dimensions_mm": [
+        29.98216438293457,
+        25.99488067626953,
+        3.1685805320739746
+      ]
+    },
+    {
+      "category": "crystals",
+      "variant": 1,
+      "seed": 2003,
+      "builder": "crystals",
+      "technology": "Houdini Copy to Points",
+      "algorithm": "maestra cristalina facetada instanciada con escala y orientación por punto",
+      "filename": "crystals__v01.stl",
+      "stl": "build/technology_examples/crystals__v01.stl",
+      "voxel_mm": 0.35,
+      "elapsed_seconds": 0.559,
+      "bytes": 3959162,
+      "houdini_points": 6868,
+      "houdini_primitives": 7604,
+      "houdini_dimensions_mm": [
+        29.98216438293457,
+        25.99488067626953,
+        10.699249267578125
+      ]
+    },
+    {
+      "category": "crystals",
+      "variant": 2,
+      "seed": 2017,
+      "builder": "crystals",
+      "technology": "Houdini Copy to Points",
+      "algorithm": "maestra cristalina facetada instanciada con escala y orientación por punto",
+      "filename": "crystals__v02.stl",
+      "stl": "build/technology_examples/crystals__v02.stl",
+      "voxel_mm": 0.35,
+      "elapsed_seconds": 0.613,
+      "bytes": 4613664,
+      "houdini_points": 7993,
+      "houdini_primitives": 8886,
+      "houdini_dimensions_mm": [
+        29.98216438293457,
+        25.99488067626953,
+        11.721884727478027
+      ]
+    },
+    {
+      "category": "industrial",
+      "variant": 1,
+      "seed": 2111,
+      "builder": "industrial",
+      "technology": "Houdini RBD Material Fracture (Metal)",
+      "algorithm": "módulos hard-surface con panel principal fracturado mediante preset Metal",
+      "filename": "industrial__v01.stl",
+      "stl": "build/technology_examples/industrial__v01.stl",
+      "voxel_mm": 0.35,
+      "elapsed_seconds": 3.098,
+      "bytes": 3818985,
+      "houdini_points": 6623,
+      "houdini_primitives": 7466,
+      "houdini_dimensions_mm": [
+        29.98216438293457,
+        25.99488067626953,
+        7.999980926513672
+      ]
+    },
+    {
+      "category": "industrial",
+      "variant": 2,
+      "seed": 2129,
+      "builder": "industrial",
+      "technology": "Houdini RBD Material Fracture (Metal)",
+      "algorithm": "módulos hard-surface con panel principal fracturado mediante preset Metal",
+      "filename": "industrial__v02.stl",
+      "stl": "build/technology_examples/industrial__v02.stl",
+      "voxel_mm": 0.35,
+      "elapsed_seconds": 2.929,
+      "bytes": 4560348,
+      "houdini_points": 7911,
+      "houdini_primitives": 8873,
+      "houdini_dimensions_mm": [
+        29.98216438293457,
+        25.99488067626953,
+        8.999990463256836
+      ]
+    },
+    {
+      "category": "alien_organic",
+      "variant": 1,
+      "seed": 2203,
+      "builder": "alien",
+      "technology": "Houdini implicit VDB growth",
+      "algorithm": "masas y tentáculos solapados, deformación orgánica y cierre SDF",
+      "filename": "alien_organic__v01.stl",
+      "stl": "build/technology_examples/alien_organic__v01.stl",
+      "voxel_mm": 0.35,
+      "elapsed_seconds": 1.19,
+      "bytes": 5727263,
+      "houdini_points": 9935,
+      "houdini_primitives": 10817,
+      "houdini_dimensions_mm": [
+        29.98216438293457,
+        25.99488067626953,
+        6.714475154876709
+      ]
+    },
+    {
+      "category": "alien_organic",
+      "variant": 2,
+      "seed": 2213,
+      "builder": "alien",
+      "technology": "Houdini implicit VDB growth",
+      "algorithm": "masas y tentáculos solapados, deformación orgánica y cierre SDF",
+      "filename": "alien_organic__v02.stl",
+      "stl": "build/technology_examples/alien_organic__v02.stl",
+      "voxel_mm": 0.35,
+      "elapsed_seconds": 1.176,
+      "bytes": 5263585,
+      "houdini_points": 9114,
+      "houdini_primitives": 9921,
+      "houdini_dimensions_mm": [
+        29.98216438293457,
+        25.99488067626953,
+        6.188424110412598
+      ]
+    }
+  ]
+}

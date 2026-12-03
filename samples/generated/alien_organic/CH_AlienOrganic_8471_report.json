@@ -1,0 +1,45 @@
+{
+  "schema": "cartographia.mesh-report/2",
+  "name": "CH_AlienOrganic_8471",
+  "category": "alien_organic",
+  "seed": 9683,
+  "voxel_mm": 1.0,
+  "source_elements": 21,
+  "vertices": 2652,
+  "triangles": 5308,
+  "dimensions_mm": {
+    "width": 35.0,
+    "depth": 31.0,
+    "height": 7.044211387634277
+  },
+  "target_bounds_mm": {
+    "width": 36,
+    "depth": 32,
+    "height": 18
+  },
+  "components": 1,
+  "watertight": true,
+  "winding_consistent": true,
+  "volume_mm3": 1880.7708183673385,
+  "bounds_ok": true,
+  "exports": [
+    {
+      "format": "stl",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/alien_organic/CH_AlienOrganic_8471.stl",
+      "bytes": 265484
+    },
+    {
+      "format": "obj",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/alien_organic/CH_AlienOrganic_8471.obj",
+      "bytes": 180527
+    },
+    {
+      "format": "glb",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/alien_organic/CH_AlienOrganic_8471.glb",
+      "bytes": 96252
+    }
+  ]
+}

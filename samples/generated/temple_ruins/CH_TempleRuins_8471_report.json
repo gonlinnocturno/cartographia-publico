@@ -1,0 +1,45 @@
+{
+  "schema": "cartographia.mesh-report/2",
+  "name": "CH_TempleRuins_8471",
+  "category": "temple_ruins",
+  "seed": 8673,
+  "voxel_mm": 1.0,
+  "source_elements": 35,
+  "vertices": 4566,
+  "triangles": 9132,
+  "dimensions_mm": {
+    "width": 39.0,
+    "depth": 34.006553649902344,
+    "height": 18.993223190307617
+  },
+  "target_bounds_mm": {
+    "width": 40,
+    "depth": 35,
+    "height": 38
+  },
+  "components": 1,
+  "watertight": true,
+  "winding_consistent": true,
+  "volume_mm3": 2916.7793214302656,
+  "bounds_ok": true,
+  "exports": [
+    {
+      "format": "stl",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/temple_ruins/CH_TempleRuins_8471.stl",
+      "bytes": 456684
+    },
+    {
+      "format": "obj",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/temple_ruins/CH_TempleRuins_8471.obj",
+      "bytes": 317295
+    },
+    {
+      "format": "glb",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/temple_ruins/CH_TempleRuins_8471.glb",
+      "bytes": 165128
+    }
+  ]
+}

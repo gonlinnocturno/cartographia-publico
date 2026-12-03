@@ -1,0 +1,209 @@
+{
+  "name": "CH_Crystals_8471",
+  "category": "crystals",
+  "seed": 9481,
+  "bounds_mm": {
+    "width": 32,
+    "depth": 28,
+    "height": 28
+  },
+  "instances": [],
+  "primitives": [
+    {
+      "kind": "crystal",
+      "op": "union",
+      "center_mm": [
+        0.735934959690816,
+        -4.719490179200866,
+        6.619327176153855
+      ],
+      "radius_mm": 2.4291658820376036,
+      "height_mm": 13.790264950320532,
+      "tip_ratio": 0.18766391099171528,
+      "sections": 6,
+      "rotation_deg": [
+        16.977961738634477,
+        6.526771113353295,
+        89.47832957144445
+      ]
+    },
+    {
+      "kind": "crystal",
+      "op": "union",
+      "center_mm": [
+        3.6351520541410394,
+        3.9721191596257777,
+        7.881733629916501
+      ],
+      "radius_mm": 1.9529954110032453,
+      "height_mm": 16.420278395659377,
+      "tip_ratio": 0.23231102725505667,
+      "sections": 6,
+      "rotation_deg": [
+        -2.701549438947932,
+        -11.845783366244273,
+        55.76602302992173
+      ]
+    },
+    {
+      "kind": "crystal",
+      "op": "union",
+      "center_mm": [
+        6.555890576453295,
+        -1.2197231331044938,
+        4.915975299322963
+      ],
+      "radius_mm": 2.6190673750278766,
+      "height_mm": 10.241615206922841,
+      "tip_ratio": 0.22497099331888307,
+      "sections": 6,
+      "rotation_deg": [
+        9.335669004183547,
+        -15.237368548676946,
+        72.99099947738002
+      ]
+    },
+    {
+      "kind": "crystal",
+      "op": "union",
+      "center_mm": [
+        7.384233182799433,
+        1.8054425087310628,
+        9.22362623477958
+      ],
+      "radius_mm": 1.3462525380797852,
+      "height_mm": 19.215887989124127,
+      "tip_ratio": 0.27168683194557625,
+      "sections": 6,
+      "rotation_deg": [
+        17.398194546052295,
+        17.465826344447606,
+        45.096150327631285
+      ]
+    },
+    {
+      "kind": "crystal",
+      "op": "union",
+      "center_mm": [
+        3.9276110616362634,
+        5.123165949113109,
+        4.023772170435445
+      ],
+      "radius_mm": 2.657644791349219,
+      "height_mm": 8.382858688407179,
+      "tip_ratio": 0.21010761483608364,
+      "sections": 5,
+      "rotation_deg": [
+        -15.429957027374256,
+        -7.089645746675007,
+        107.43459973159362
+      ]
+    },
+    {
+      "kind": "crystal",
+      "op": "union",
+      "center_mm": [
+        -7.744392997569218,
+        -1.5441864979049231,
+        7.8774833510686095
+      ],
+      "radius_mm": 2.7969058986585607,
+      "height_mm": 16.411423648059603,
+      "tip_ratio": 0.22468280411046754,
+      "sections": 7,
+      "rotation_deg": [
+        14.607871104474718,
+        1.3659670768684542,
+        63.614830658758656
+      ]
+    },
+    {
+      "kind": "crystal",
+      "op": "union",
+      "center_mm": [
+        5.339419568933968,
+        -1.7354506235816172,
+        3.306253686374033
+      ],
+      "radius_mm": 1.9658332885634846,
+      "height_mm": 6.888028513279235,
+      "tip_ratio": 0.2372769248894982,
+      "sections": 5,
+      "rotation_deg": [
+        0.942376755269823,
+        12.863813898649337,
+        98.84015263607692
+      ]
+    },
+    {
+      "kind": "crystal",
+      "op": "union",
+      "center_mm": [
+        -6.655872378952152,
+        1.645945437411885,
+        4.493701990576932
+      ],
+      "radius_mm": 2.868002107731158,
+      "height_mm": 9.361879147035276,
+      "tip_ratio": 0.26812079030497243,
+      "sections": 6,
+      "rotation_deg": [
+        10.401245119451382,
+        -4.223898853257133,
+        119.35380294325589
+      ]
+    },
+    {
+      "kind": "ellipsoid",
+      "op": "union",
+      "center_mm": [
+        0,
+        0,
+        1.0
+      ],
+      "size_mm": [
+        13.44,
+        11.200000000000001,
+        2.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "curves": [],
+  "terrain": [],
+  "surface": {
+    "medium_detail_mm": 0.03,
+    "micro_detail_mm": 0.0
+  },
+  "finish": {
+    "voxel_mm": 0.65,
+    "base_thickness_mm": 0.8,
+    "medium_detail_mm": 0.14,
+    "micro_detail_mm": 0.04,
+    "detail_scale_mm": 2.4,
+    "micro_scale_mm": 0.8,
+    "flat_bottom": true,
+    "single_shell": true,
+    "max_triangles": 600000,
+    "morphology_close": 1
+  },
+  "output": {
+    "directory": "build/crystals",
+    "formats": [
+      "stl",
+      "obj",
+      "glb",
+      "plan"
+    ]
+  },
+  "metadata": {
+    "strategy": "CrystalsStrategy",
+    "recipe_source": "/mnt/data/cartographia_universal_generator_5.0/recipes/crystals.json"
+  },
+  "schema": "cartographia.plan/2",
+  "version": "5.0.0"
+}

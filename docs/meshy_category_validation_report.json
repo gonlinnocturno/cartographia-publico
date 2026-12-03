@@ -1,0 +1,488 @@
+{
+  "count": 24,
+  "watertight": 0,
+  "one_component": 0,
+  "triangles_total": 616292,
+  "rows": [
+    {
+      "name": "alien_organic_A",
+      "vertices": 12971,
+      "triangles": 25996,
+      "watertight": false,
+      "winding_consistent": false,
+      "components": 38,
+      "dimensions_raw": [
+        1890.7149658203125,
+        1616.0892333984375,
+        1539.5443725585938
+      ],
+      "scale_to_28mm_xy": 0.014809212655621953,
+      "dimensions_at_28mm_xy": [
+        28.0,
+        23.933009127858522,
+        22.799440005986284
+      ],
+      "volume_raw": 626378812.6048716
+    },
+    {
+      "name": "alien_organic_B",
+      "vertices": 12851,
+      "triangles": 25751,
+      "watertight": false,
+      "winding_consistent": true,
+      "components": 47,
+      "dimensions_raw": [
+        1776.1309814453125,
+        1898.3853149414062,
+        1156.1470947265625
+      ],
+      "scale_to_28mm_xy": 0.0147493766305626,
+      "dimensions_at_28mm_xy": [
+        26.19682479054771,
+        28.0,
+        17.052448940452805
+      ],
+      "volume_raw": 1601035034.930811
+    },
+    {
+      "name": "bones_A",
+      "vertices": 12741,
+      "triangles": 25704,
+      "watertight": false,
+      "winding_consistent": false,
+      "components": 54,
+      "dimensions_raw": [
+        1898.6220092773438,
+        1897.1162109375,
+        764.8840026855469
+      ],
+      "scale_to_28mm_xy": 0.014747537879147099,
+      "dimensions_at_28mm_xy": [
+        28.0,
+        27.977793181944797,
+        11.280155802758754
+      ],
+      "volume_raw": 632594419.1871787
+    },
+    {
+      "name": "bones_B",
+      "vertices": 12913,
+      "triangles": 25883,
+      "watertight": false,
+      "winding_consistent": true,
+      "components": 34,
+      "dimensions_raw": [
+        1898.5059814453125,
+        1897.9292602539062,
+        764.0142211914062
+      ],
+      "scale_to_28mm_xy": 0.014748439179888122,
+      "dimensions_at_28mm_xy": [
+        28.0,
+        27.99149426258479,
+        11.268017273811045
+      ],
+      "volume_raw": 493542439.1887522
+    },
+    {
+      "name": "cactus_A",
+      "vertices": 12908,
+      "triangles": 25809,
+      "watertight": false,
+      "winding_consistent": false,
+      "components": 90,
+      "dimensions_raw": [
+        1885.6809692382812,
+        1896.8623046875,
+        1110.2783203125
+      ],
+      "scale_to_28mm_xy": 0.014761219056758514,
+      "dimensions_at_28mm_xy": [
+        27.834949858086983,
+        28.0,
+        16.38906150010271
+      ],
+      "volume_raw": 958919875.0589365
+    },
+    {
+      "name": "cactus_B",
+      "vertices": 12876,
+      "triangles": 25642,
+      "watertight": false,
+      "winding_consistent": false,
+      "components": 212,
+      "dimensions_raw": [
+        1582.0449829101562,
+        1581.8002319335938,
+        1895.05517578125
+      ],
+      "scale_to_28mm_xy": 0.017698611798315795,
+      "dimensions_at_28mm_xy": [
+        28.0,
+        27.995668247478562,
+        33.53984589254144
+      ],
+      "volume_raw": 1041786016.8214401
+    },
+    {
+      "name": "coral_A",
+      "vertices": 13051,
+      "triangles": 26094,
+      "watertight": false,
+      "winding_consistent": true,
+      "components": 5,
+      "dimensions_raw": [
+        1512.7439575195312,
+        1592.4982299804688,
+        1899.248291015625
+      ],
+      "scale_to_28mm_xy": 0.017582437124808236,
+      "dimensions_at_28mm_xy": [
+        26.597725519020738,
+        27.999999999999996,
+        33.39341366118172
+      ],
+      "volume_raw": 839417324.008194
+    },
+    {
+      "name": "coral_B",
+      "vertices": 13039,
+      "triangles": 26065,
+      "watertight": false,
+      "winding_consistent": false,
+      "components": 47,
+      "dimensions_raw": [
+        1867.9329833984375,
+        1897.439208984375,
+        1352.1550903320312
+      ],
+      "scale_to_28mm_xy": 0.014756731002194956,
+      "dimensions_at_28mm_xy": [
+        27.56458456613824,
+        28.0,
+        19.95338894127841
+      ],
+      "volume_raw": 1683948857.5430014
+    },
+    {
+      "name": "crystals_A",
+      "vertices": 12923,
+      "triangles": 25862,
+      "watertight": false,
+      "winding_consistent": true,
+      "components": 26,
+      "dimensions_raw": [
+        1706.0989379882812,
+        1867.8121948242188,
+        709.6701049804688
+      ],
+      "scale_to_28mm_xy": 0.01499080050852495,
+      "dimensions_at_28mm_xy": [
+        25.575788827188603,
+        28.0,
+        10.638522970626166
+      ],
+      "volume_raw": 476489158.0080221
+    },
+    {
+      "name": "crystals_B",
+      "vertices": 12725,
+      "triangles": 25491,
+      "watertight": false,
+      "winding_consistent": true,
+      "components": 34,
+      "dimensions_raw": [
+        1898.510009765625,
+        1295.3671264648438,
+        1220.2041015625
+      ],
+      "scale_to_28mm_xy": 0.014748407886169986,
+      "dimensions_at_28mm_xy": [
+        28.0,
+        19.104602743439454,
+        17.99606779422134
+      ],
+      "volume_raw": 1072512610.4995857
+    },
+    {
+      "name": "fungi_A",
+      "vertices": 12741,
+      "triangles": 25543,
+      "watertight": false,
+      "winding_consistent": false,
+      "components": 42,
+      "dimensions_raw": [
+        1898.8580322265625,
+        1898.6222534179688,
+        956.0740661621094
+      ],
+      "scale_to_28mm_xy": 0.014745704799830542,
+      "dimensions_at_28mm_xy": [
+        28.0,
+        27.99652327529042,
+        14.097985946400119
+      ],
+      "volume_raw": 801458754.4619471
+    },
+    {
+      "name": "fungi_B",
+      "vertices": 12940,
+      "triangles": 25875,
+      "watertight": false,
+      "winding_consistent": true,
+      "components": 34,
+      "dimensions_raw": [
+        1897.4109497070312,
+        1750.9262084960938,
+        1221.1072998046875
+      ],
+      "scale_to_28mm_xy": 0.014756950783025325,
+      "dimensions_at_28mm_xy": [
+        28.0,
+        25.838331883485992,
+        18.019820324010723
+      ],
+      "volume_raw": 753210559.7089052
+    },
+    {
+      "name": "industrial_A",
+      "vertices": 12538,
+      "triangles": 25168,
+      "watertight": false,
+      "winding_consistent": true,
+      "components": 82,
+      "dimensions_raw": [
+        1895.6400146484375,
+        1898.416259765625,
+        1119.269287109375
+      ],
+      "scale_to_28mm_xy": 0.014749136210757501,
+      "dimensions_at_28mm_xy": [
+        27.95905278261215,
+        28.0,
+        16.508255172093616
+      ],
+      "volume_raw": 833828155.7259674
+    },
+    {
+      "name": "industrial_B",
+      "vertices": 12704,
+      "triangles": 25524,
+      "watertight": false,
+      "winding_consistent": false,
+      "components": 74,
+      "dimensions_raw": [
+        1897.281982421875,
+        1895.69921875,
+        1738.8392333984375
+      ],
+      "scale_to_28mm_xy": 0.014757953883195623,
+      "dimensions_at_28mm_xy": [
+        28.0,
+        27.97664164672247,
+        25.661709216785372
+      ],
+      "volume_raw": 1528865050.9772546
+    },
+    {
+      "name": "plants_A",
+      "vertices": 12477,
+      "triangles": 25516,
+      "watertight": false,
+      "winding_consistent": false,
+      "components": 138,
+      "dimensions_raw": [
+        1830.4990234375,
+        1843.9282836914062,
+        1899.154296875
+      ],
+      "scale_to_28mm_xy": 0.01518497234824453,
+      "dimensions_at_28mm_xy": [
+        27.796077054387055,
+        28.0,
+        28.838605483096657
+      ],
+      "volume_raw": 521687282.1367008
+    },
+    {
+      "name": "plants_B",
+      "vertices": 12674,
+      "triangles": 25397,
+      "watertight": false,
+      "winding_consistent": false,
+      "components": 107,
+      "dimensions_raw": [
+        1897.6849975585938,
+        1897.4522094726562,
+        891.0171813964844
+      ],
+      "scale_to_28mm_xy": 0.014754819707181387,
+      "dimensions_at_28mm_xy": [
+        28.0,
+        27.996565253762014,
+        13.146797867506061
+      ],
+      "volume_raw": 847188927.4093541
+    },
+    {
+      "name": "rock_formation_A",
+      "vertices": 12893,
+      "triangles": 25789,
+      "watertight": false,
+      "winding_consistent": false,
+      "components": 36,
+      "dimensions_raw": [
+        1638.4619750976562,
+        1897.921142578125,
+        852.3331298828125
+      ],
+      "scale_to_28mm_xy": 0.014752983868426148,
+      "dimensions_at_28mm_xy": [
+        24.172203087645368,
+        28.0,
+        12.574456915686302
+      ],
+      "volume_raw": 1407723407.251971
+    },
+    {
+      "name": "rock_formation_B",
+      "vertices": 12588,
+      "triangles": 25206,
+      "watertight": false,
+      "winding_consistent": false,
+      "components": 86,
+      "dimensions_raw": [
+        1898.9450073242188,
+        1899.0012817382812,
+        659.0591125488281
+      ],
+      "scale_to_28mm_xy": 0.014744592470400943,
+      "dimensions_at_28mm_xy": [
+        27.99917025669814,
+        28.0,
+        9.71755802843658
+      ],
+      "volume_raw": 664377458.6348251
+    },
+    {
+      "name": "roots_A",
+      "vertices": 12814,
+      "triangles": 25691,
+      "watertight": false,
+      "winding_consistent": false,
+      "components": 52,
+      "dimensions_raw": [
+        1891.740966796875,
+        1896.354248046875,
+        1099.5721435546875
+      ],
+      "scale_to_28mm_xy": 0.01476517376900346,
+      "dimensions_at_28mm_xy": [
+        27.93188410069846,
+        28.0,
+        16.235373771140576
+      ],
+      "volume_raw": 444823341.9871445
+    },
+    {
+      "name": "roots_B",
+      "vertices": 12621,
+      "triangles": 25353,
+      "watertight": false,
+      "winding_consistent": true,
+      "components": 44,
+      "dimensions_raw": [
+        1825.5479736328125,
+        1896.876220703125,
+        712.7140197753906
+      ],
+      "scale_to_28mm_xy": 0.014761110764318134,
+      "dimensions_at_28mm_xy": [
+        26.947115844370465,
+        28.0,
+        10.520450589186966
+      ],
+      "volume_raw": 436519688.90708035
+    },
+    {
+      "name": "temple_ruins_A",
+      "vertices": 12921,
+      "triangles": 25843,
+      "watertight": false,
+      "winding_consistent": true,
+      "components": 14,
+      "dimensions_raw": [
+        1896.5460205078125,
+        1897.4132690429688,
+        1437.1251831054688
+      ],
+      "scale_to_28mm_xy": 0.014756932744611219,
+      "dimensions_at_28mm_xy": [
+        27.987202071693837,
+        28.0,
+        21.207559672674485
+      ],
+      "volume_raw": 1205141392.232437
+    },
+    {
+      "name": "temple_ruins_B",
+      "vertices": 12784,
+      "triangles": 25565,
+      "watertight": false,
+      "winding_consistent": true,
+      "components": 21,
+      "dimensions_raw": [
+        1898.1309814453125,
+        1898.1182250976562,
+        1090.039306640625
+      ],
+      "scale_to_28mm_xy": 0.01475135292227288,
+      "dimensions_at_28mm_xy": [
+        28.0,
+        27.999811826613723,
+        16.079554511405487
+      ],
+      "volume_raw": 693397336.8526326
+    },
+    {
+      "name": "terrain_A",
+      "vertices": 12892,
+      "triangles": 25796,
+      "watertight": false,
+      "winding_consistent": true,
+      "components": 52,
+      "dimensions_raw": [
+        1895.43701171875,
+        1898.0692749023438,
+        297.95416259765625
+      ],
+      "scale_to_28mm_xy": 0.014751832491172172,
+      "dimensions_at_28mm_xy": [
+        27.961169294442946,
+        28.0,
+        4.395369896688102
+      ],
+      "volume_raw": 438101217.99491525
+    },
+    {
+      "name": "terrain_B",
+      "vertices": 12880,
+      "triangles": 25729,
+      "watertight": false,
+      "winding_consistent": false,
+      "components": 41,
+      "dimensions_raw": [
+        1898.748046875,
+        1897.1022338867188,
+        520.7361145019531
+      ],
+      "scale_to_28mm_xy": 0.014746558947661853,
+      "dimensions_at_28mm_xy": [
+        28.0,
+        27.975729921751483,
+        7.679065808679444
+      ],
+      "volume_raw": 668071875.8668162
+    }
+  ]
+}

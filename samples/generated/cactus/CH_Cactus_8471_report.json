@@ -1,0 +1,45 @@
+{
+  "schema": "cartographia.mesh-report/2",
+  "name": "CH_Cactus_8471",
+  "category": "cactus",
+  "seed": 9178,
+  "voxel_mm": 1.0,
+  "source_elements": 5,
+  "vertices": 2740,
+  "triangles": 5476,
+  "dimensions_mm": {
+    "width": 31.004634857177734,
+    "depth": 27.0,
+    "height": 23.000389099121094
+  },
+  "target_bounds_mm": {
+    "width": 32,
+    "depth": 28,
+    "height": 30
+  },
+  "components": 1,
+  "watertight": true,
+  "winding_consistent": true,
+  "volume_mm3": 1744.4110407501448,
+  "bounds_ok": true,
+  "exports": [
+    {
+      "format": "stl",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/cactus/CH_Cactus_8471.stl",
+      "bytes": 273884
+    },
+    {
+      "format": "obj",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/cactus/CH_Cactus_8471.obj",
+      "bytes": 186447
+    },
+    {
+      "format": "glb",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/cactus/CH_Cactus_8471.glb",
+      "bytes": 99340
+    }
+  ]
+}

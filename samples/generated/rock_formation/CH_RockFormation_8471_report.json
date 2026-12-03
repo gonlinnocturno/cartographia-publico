@@ -1,0 +1,45 @@
+{
+  "schema": "cartographia.mesh-report/2",
+  "name": "CH_RockFormation_8471",
+  "category": "rock_formation",
+  "seed": 8572,
+  "voxel_mm": 1.0,
+  "source_elements": 14,
+  "vertices": 2990,
+  "triangles": 5976,
+  "dimensions_mm": {
+    "width": 31.0,
+    "depth": 27.056156158447266,
+    "height": 15.08234977722168
+  },
+  "target_bounds_mm": {
+    "width": 32,
+    "depth": 28,
+    "height": 24
+  },
+  "components": 1,
+  "watertight": true,
+  "winding_consistent": true,
+  "volume_mm3": 3401.8220468739523,
+  "bounds_ok": true,
+  "exports": [
+    {
+      "format": "stl",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/rock_formation/CH_RockFormation_8471.stl",
+      "bytes": 298884
+    },
+    {
+      "format": "obj",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/rock_formation/CH_RockFormation_8471.obj",
+      "bytes": 204248
+    },
+    {
+      "format": "glb",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/rock_formation/CH_RockFormation_8471.glb",
+      "bytes": 108340
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "cartographia.mesh-report/2",
+  "name": "CH_Bones_8471",
+  "category": "bones",
+  "seed": 9380,
+  "voxel_mm": 1.0,
+  "source_elements": 19,
+  "vertices": 2526,
+  "triangles": 5048,
+  "dimensions_mm": {
+    "width": 35.0,
+    "depth": 31.0,
+    "height": 6.002427577972412
+  },
+  "target_bounds_mm": {
+    "width": 36,
+    "depth": 32,
+    "height": 10
+  },
+  "components": 1,
+  "watertight": true,
+  "winding_consistent": true,
+  "volume_mm3": 1263.6284678921238,
+  "bounds_ok": true,
+  "exports": [
+    {
+      "format": "stl",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/bones/CH_Bones_8471.stl",
+      "bytes": 252484
+    },
+    {
+      "format": "obj",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/bones/CH_Bones_8471.obj",
+      "bytes": 172217
+    },
+    {
+      "format": "glb",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/bones/CH_Bones_8471.glb",
+      "bytes": 91620
+    }
+  ]
+}

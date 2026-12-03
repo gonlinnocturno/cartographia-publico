@@ -1,0 +1,77 @@
+{
+  "version": "5.0.0",
+  "items": [
+    {
+      "recipe": "/mnt/data/cartographia_universal_generator_5.0/recipes/alien_organic.json",
+      "ok": true,
+      "category": "alien_organic",
+      "triangles": 5308
+    },
+    {
+      "recipe": "/mnt/data/cartographia_universal_generator_5.0/recipes/bones.json",
+      "ok": true,
+      "category": "bones",
+      "triangles": 5048
+    },
+    {
+      "recipe": "/mnt/data/cartographia_universal_generator_5.0/recipes/cactus.json",
+      "ok": true,
+      "category": "cactus",
+      "triangles": 5476
+    },
+    {
+      "recipe": "/mnt/data/cartographia_universal_generator_5.0/recipes/coral.json",
+      "ok": true,
+      "category": "coral",
+      "triangles": 6440
+    },
+    {
+      "recipe": "/mnt/data/cartographia_universal_generator_5.0/recipes/crystals.json",
+      "ok": true,
+      "category": "crystals",
+      "triangles": 6136
+    },
+    {
+      "recipe": "/mnt/data/cartographia_universal_generator_5.0/recipes/fungi.json",
+      "ok": true,
+      "category": "fungi",
+      "triangles": 6888
+    },
+    {
+      "recipe": "/mnt/data/cartographia_universal_generator_5.0/recipes/industrial.json",
+      "ok": true,
+      "category": "industrial",
+      "triangles": 7908
+    },
+    {
+      "recipe": "/mnt/data/cartographia_universal_generator_5.0/recipes/plants.json",
+      "ok": true,
+      "category": "plants",
+      "triangles": 5424
+    },
+    {
+      "recipe": "/mnt/data/cartographia_universal_generator_5.0/recipes/rock_formation.json",
+      "ok": true,
+      "category": "rock_formation",
+      "triangles": 5976
+    },
+    {
+      "recipe": "/mnt/data/cartographia_universal_generator_5.0/recipes/roots.json",
+      "ok": true,
+      "category": "roots",
+      "triangles": 4328
+    },
+    {
+      "recipe": "/mnt/data/cartographia_universal_generator_5.0/recipes/temple_ruins.json",
+      "ok": true,
+      "category": "temple_ruins",
+      "triangles": 9132
+    },
+    {
+      "recipe": "/mnt/data/cartographia_universal_generator_5.0/recipes/terrain.json",
+      "ok": true,
+      "category": "terrain",
+      "triangles": 4604
+    }
+  ]
+}

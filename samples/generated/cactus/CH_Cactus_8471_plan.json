@@ -1,0 +1,151 @@
+{
+  "name": "CH_Cactus_8471",
+  "category": "cactus",
+  "seed": 9178,
+  "bounds_mm": {
+    "width": 32,
+    "depth": 28,
+    "height": 30
+  },
+  "instances": [],
+  "primitives": [],
+  "curves": [
+    {
+      "kind": "curve",
+      "op": "union",
+      "profile": "round",
+      "points_mm": [
+        [
+          7.345847557367135,
+          3.932741249731222,
+          0.5
+        ],
+        [
+          7.463638806449739,
+          3.482694624895597,
+          20.408243355744418
+        ]
+      ],
+      "radii_mm": [
+        1.8142912061820484,
+        1.4151471408219978
+      ]
+    },
+    {
+      "kind": "curve",
+      "op": "union",
+      "profile": "round",
+      "points_mm": [
+        [
+          -7.624121796685502,
+          0.2137025655840111,
+          0.5
+        ],
+        [
+          -7.4938985896577,
+          -0.12867970746271287,
+          11.80859886577578
+        ]
+      ],
+      "radii_mm": [
+        1.5792143214158223,
+        1.2317871707043415
+      ]
+    },
+    {
+      "kind": "curve",
+      "op": "union",
+      "profile": "round",
+      "points_mm": [
+        [
+          -7.624121796685502,
+          0.2137025655840111,
+          4.762888077204036
+        ],
+        [
+          -5.912144117080474,
+          0.7291935344085213,
+          4.328133722764127
+        ],
+        [
+          -4.511435106494542,
+          0.2186361458924749,
+          8.05078909767364
+        ]
+      ],
+      "radii_mm": [
+        1.1844107410618667,
+        0.9791128792778098,
+        0.7896071607079111
+      ]
+    },
+    {
+      "kind": "curve",
+      "op": "union",
+      "profile": "round",
+      "points_mm": [
+        [
+          2.399369795876654,
+          0.3130949676043306,
+          0.5
+        ],
+        [
+          2.327012216821564,
+          0.28978111316910643,
+          16.704630968313513
+        ]
+      ],
+      "radii_mm": [
+        2.1863349149829876,
+        1.7053412336867304
+      ]
+    }
+  ],
+  "terrain": [
+    {
+      "kind": "heightfield",
+      "style": "desert",
+      "seed": 9207,
+      "size_mm": [
+        32.0,
+        28.0
+      ],
+      "base_mm": 0.8,
+      "amplitude_mm": 0.7,
+      "feature_mm": 5.5,
+      "resolution_mm": 0.65
+    }
+  ],
+  "surface": {
+    "medium_detail_mm": 0.08,
+    "micro_detail_mm": 0.03,
+    "vertical_ribs": 0.1
+  },
+  "finish": {
+    "voxel_mm": 0.65,
+    "base_thickness_mm": 0.8,
+    "medium_detail_mm": 0.14,
+    "micro_detail_mm": 0.04,
+    "detail_scale_mm": 2.4,
+    "micro_scale_mm": 0.8,
+    "flat_bottom": true,
+    "single_shell": true,
+    "max_triangles": 600000,
+    "morphology_close": 1
+  },
+  "output": {
+    "directory": "build/cactus",
+    "formats": [
+      "stl",
+      "obj",
+      "glb",
+      "plan"
+    ]
+  },
+  "metadata": {
+    "strategy": "CactusStrategy",
+    "recipe_source": "/mnt/data/cartographia_universal_generator_5.0/recipes/cactus.json"
+  },
+  "schema": "cartographia.plan/2",
+  "version": "5.0.0"
+}

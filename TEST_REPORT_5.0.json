@@ -1,0 +1,173 @@
+{
+  "version": "5.0.0",
+  "status": "passed_with_dcc_runtime_pending",
+  "checks": {
+    "python_compileall": true,
+    "unit_tests": {
+      "passed": 5,
+      "run": 5,
+      "failures": 0,
+      "errors": 0
+    },
+    "all_12_categories_planned": true,
+    "all_12_categories_mesh_built": true,
+    "all_sample_meshes_watertight": true,
+    "all_sample_meshes_single_component": true,
+    "all_sample_meshes_within_bounds": true,
+    "external_master_asset_test": true,
+    "blender_runtime": "pending: Blender 5.2 not executed in this environment",
+    "houdini_runtime": "pending: Houdini Apprentice not available in this environment",
+    "unreal_runtime": "pending: Unreal Editor not available in this environment"
+  },
+  "sample_quality": {
+    "voxel_mm": 1.0,
+    "purpose": "technical draft"
+  },
+  "categories": [
+    {
+      "category": "alien_organic",
+      "triangles": 5308,
+      "watertight": true,
+      "components": 1,
+      "bounds_ok": true,
+      "dimensions_mm": {
+        "width": 35.0,
+        "depth": 31.0,
+        "height": 7.044211387634277
+      }
+    },
+    {
+      "category": "bones",
+      "triangles": 5048,
+      "watertight": true,
+      "components": 1,
+      "bounds_ok": true,
+      "dimensions_mm": {
+        "width": 35.0,
+        "depth": 31.0,
+        "height": 6.002427577972412
+      }
+    },
+    {
+      "category": "cactus",
+      "triangles": 5476,
+      "watertight": true,
+      "components": 1,
+      "bounds_ok": true,
+      "dimensions_mm": {
+        "width": 31.004634857177734,
+        "depth": 27.0,
+        "height": 23.000389099121094
+      }
+    },
+    {
+      "category": "coral",
+      "triangles": 6440,
+      "watertight": true,
+      "components": 1,
+      "bounds_ok": true,
+      "dimensions_mm": {
+        "width": 35.0358772277832,
+        "depth": 31.033827781677246,
+        "height": 21.00974464416504
+      }
+    },
+    {
+      "category": "crystals",
+      "triangles": 6136,
+      "watertight": true,
+      "components": 1,
+      "bounds_ok": true,
+      "dimensions_mm": {
+        "width": 31.0,
+        "depth": 27.0,
+        "height": 20.998783111572266
+      }
+    },
+    {
+      "category": "fungi",
+      "triangles": 6888,
+      "watertight": true,
+      "components": 1,
+      "bounds_ok": true,
+      "dimensions_mm": {
+        "width": 31.042489051818848,
+        "depth": 27.008731842041016,
+        "height": 16.02216339111328
+      }
+    },
+    {
+      "category": "industrial",
+      "triangles": 7908,
+      "watertight": true,
+      "components": 1,
+      "bounds_ok": true,
+      "dimensions_mm": {
+        "width": 39.0,
+        "depth": 34.0,
+        "height": 9.018806457519531
+      }
+    },
+    {
+      "category": "plants",
+      "triangles": 5424,
+      "watertight": true,
+      "components": 1,
+      "bounds_ok": true,
+      "dimensions_mm": {
+        "width": 31.016826629638672,
+        "depth": 27.0,
+        "height": 8.013015747070312
+      }
+    },
+    {
+      "category": "rock_formation",
+      "triangles": 5976,
+      "watertight": true,
+      "components": 1,
+      "bounds_ok": true,
+      "dimensions_mm": {
+        "width": 31.0,
+        "depth": 27.056156158447266,
+        "height": 15.08234977722168
+      }
+    },
+    {
+      "category": "roots",
+      "triangles": 4328,
+      "watertight": true,
+      "components": 1,
+      "bounds_ok": true,
+      "dimensions_mm": {
+        "width": 35.0,
+        "depth": 31.0,
+        "height": 4.018807411193848
+      }
+    },
+    {
+      "category": "temple_ruins",
+      "triangles": 9132,
+      "watertight": true,
+      "components": 1,
+      "bounds_ok": true,
+      "dimensions_mm": {
+        "width": 39.0,
+        "depth": 34.006553649902344,
+        "height": 18.993223190307617
+      }
+    },
+    {
+      "category": "terrain",
+      "triangles": 4604,
+      "watertight": true,
+      "components": 1,
+      "bounds_ok": true,
+      "dimensions_mm": {
+        "width": 31.014145851135254,
+        "depth": 31.02753448486328,
+        "height": 3.0113096237182617
+      }
+    }
+  ],
+  "test_output": "test_all_categories_build_draft_mesh (test_generator.GeneratorTests.test_all_categories_build_draft_mesh) ... ok\ntest_all_recipe_files_exist_and_validate (test_generator.GeneratorTests.test_all_recipe_files_exist_and_validate) ... ok\ntest_deterministic_plans (test_generator.GeneratorTests.test_deterministic_plans) ... ok\ntest_optional_master_asset_instance (test_generator.GeneratorTests.test_optional_master_asset_instance) ... ok\ntest_seed_changes_plan (test_generator.GeneratorTests.test_seed_changes_plan) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 1.047s\n\nOK\n"
+}

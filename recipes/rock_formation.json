@@ -1,0 +1,44 @@
+{
+  "schema": "cartographia.recipe/2",
+  "name": "CH_RockFormation_8471",
+  "category": "rock_formation",
+  "seed": 8572,
+  "bounds_mm": {
+    "width": 32,
+    "depth": 28,
+    "height": 24
+  },
+  "rules": {
+    "main_count": 4,
+    "debris_count": 8,
+    "verticality": 0.35,
+    "crack_count": 2,
+    "strata_mm": 0.16,
+    "strata_spacing_mm": 1.5
+  },
+  "surface": {
+    "medium_detail_mm": 0.18,
+    "micro_detail_mm": 0.05
+  },
+  "finish": {
+    "voxel_mm": 0.65,
+    "base_thickness_mm": 0.8,
+    "medium_detail_mm": 0.14,
+    "micro_detail_mm": 0.04,
+    "detail_scale_mm": 2.4,
+    "micro_scale_mm": 0.8,
+    "flat_bottom": true,
+    "single_shell": true,
+    "max_triangles": 600000,
+    "morphology_close": 1
+  },
+  "output": {
+    "directory": "build/rock_formation",
+    "formats": [
+      "stl",
+      "obj",
+      "glb",
+      "plan"
+    ]
+  }
+}

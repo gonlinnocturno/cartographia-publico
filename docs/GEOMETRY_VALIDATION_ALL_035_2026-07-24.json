@@ -1,0 +1,320 @@
+{
+  "schema": "cartographia.geometry-validation/1",
+  "categories": [
+    "rock_formation",
+    "temple_ruins",
+    "terrain",
+    "roots",
+    "fungi",
+    "plants",
+    "cactus",
+    "coral",
+    "bones",
+    "crystals",
+    "industrial",
+    "alien_organic"
+  ],
+  "ok": true,
+  "items": [
+    {
+      "category": "rock_formation",
+      "name": "CH_RockFormation_8471",
+      "recipe": "recipes/rock_formation.json",
+      "stl": "build/rock_formation_035/CH_RockFormation_8471.stl",
+      "bytes": 2382284,
+      "vertices": 23824,
+      "triangles": 47644,
+      "components": 1,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 2831.940688235596,
+      "dimensions_mm": {
+        "width": 31.50682830810547,
+        "depth": 27.66966438293457,
+        "height": 14.853814125061035
+      },
+      "target_bounds_mm": {
+        "width": 32.0,
+        "depth": 28.0,
+        "height": 24.0
+      },
+      "dimensions_ok": true,
+      "ok": true
+    },
+    {
+      "category": "temple_ruins",
+      "name": "CH_TempleRuins_8471",
+      "recipe": "recipes/temple_ruins.json",
+      "stl": "build/all_035/temple_ruins/CH_TempleRuins_8471.stl",
+      "bytes": 2931684,
+      "vertices": 29318,
+      "triangles": 58632,
+      "components": 1,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 2675.2301686436863,
+      "dimensions_mm": {
+        "width": 39.5739688873291,
+        "depth": 34.65942192077637,
+        "height": 17.860137939453125
+      },
+      "target_bounds_mm": {
+        "width": 40.0,
+        "depth": 35.0,
+        "height": 38.0
+      },
+      "dimensions_ok": true,
+      "ok": true
+    },
+    {
+      "category": "terrain",
+      "name": "CH_Terrain_8471",
+      "recipe": "recipes/terrain.json",
+      "stl": "build/all_035/terrain/CH_Terrain_8471.stl",
+      "bytes": 1918884,
+      "vertices": 19190,
+      "triangles": 38376,
+      "components": 1,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 1183.7051104449572,
+      "dimensions_mm": {
+        "width": 31.544718742370605,
+        "depth": 31.53636932373047,
+        "height": 2.1089417934417725
+      },
+      "target_bounds_mm": {
+        "width": 32.0,
+        "depth": 32.0,
+        "height": 6.0
+      },
+      "dimensions_ok": true,
+      "ok": true
+    },
+    {
+      "category": "roots",
+      "name": "CH_Roots_8471",
+      "recipe": "recipes/roots.json",
+      "stl": "build/all_035/roots/CH_Roots_8471.stl",
+      "bytes": 1714484,
+      "vertices": 17146,
+      "triangles": 34288,
+      "components": 1,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 1080.8137873445646,
+      "dimensions_mm": {
+        "width": 35.7097225189209,
+        "depth": 31.516645431518555,
+        "height": 2.830528974533081
+      },
+      "target_bounds_mm": {
+        "width": 36.0,
+        "depth": 32.0,
+        "height": 12.0
+      },
+      "dimensions_ok": true,
+      "ok": true
+    },
+    {
+      "category": "fungi",
+      "name": "CH_Fungi_8471",
+      "recipe": "recipes/fungi.json",
+      "stl": "build/all_035/fungi/CH_Fungi_8471.stl",
+      "bytes": 2407484,
+      "vertices": 24072,
+      "triangles": 48148,
+      "components": 1,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 1320.4126887106188,
+      "dimensions_mm": {
+        "width": 31.535287857055664,
+        "depth": 27.665515899658203,
+        "height": 15.448199272155762
+      },
+      "target_bounds_mm": {
+        "width": 32.0,
+        "depth": 28.0,
+        "height": 24.0
+      },
+      "dimensions_ok": true,
+      "ok": true
+    },
+    {
+      "category": "plants",
+      "name": "CH_Plants_8471",
+      "recipe": "recipes/plants.json",
+      "stl": "build/all_035/plants/CH_Plants_8471.stl",
+      "bytes": 2156484,
+      "vertices": 21558,
+      "triangles": 43128,
+      "components": 1,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 1100.2008034231098,
+      "dimensions_mm": {
+        "width": 31.52060890197754,
+        "depth": 27.663155555725098,
+        "height": 7.7108154296875
+      },
+      "target_bounds_mm": {
+        "width": 32.0,
+        "depth": 28.0,
+        "height": 18.0
+      },
+      "dimensions_ok": true,
+      "ok": true
+    },
+    {
+      "category": "cactus",
+      "name": "CH_Cactus_8471",
+      "recipe": "recipes/cactus.json",
+      "stl": "build/all_035/cactus/CH_Cactus_8471.stl",
+      "bytes": 2160884,
+      "vertices": 21610,
+      "triangles": 43216,
+      "components": 1,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 1406.2279273118563,
+      "dimensions_mm": {
+        "width": 31.509554862976074,
+        "depth": 27.670347213745117,
+        "height": 22.07000732421875
+      },
+      "target_bounds_mm": {
+        "width": 32.0,
+        "depth": 28.0,
+        "height": 30.0
+      },
+      "dimensions_ok": true,
+      "ok": true
+    },
+    {
+      "category": "coral",
+      "name": "CH_Coral_8471",
+      "recipe": "recipes/coral.json",
+      "stl": "build/all_035/coral/CH_Coral_8471.stl",
+      "bytes": 2350284,
+      "vertices": 23504,
+      "triangles": 47004,
+      "components": 1,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 1356.187865446381,
+      "dimensions_mm": {
+        "width": 35.711341857910156,
+        "depth": 31.522774696350098,
+        "height": 20.667924880981445
+      },
+      "target_bounds_mm": {
+        "width": 36.0,
+        "depth": 32.0,
+        "height": 28.0
+      },
+      "dimensions_ok": true,
+      "ok": true
+    },
+    {
+      "category": "bones",
+      "name": "CH_Bones_8471",
+      "recipe": "recipes/bones.json",
+      "stl": "build/all_035/bones/CH_Bones_8471.stl",
+      "bytes": 2082484,
+      "vertices": 20826,
+      "triangles": 41648,
+      "components": 1,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 1174.571274199303,
+      "dimensions_mm": {
+        "width": 35.716806411743164,
+        "depth": 31.51007843017578,
+        "height": 5.283226013183594
+      },
+      "target_bounds_mm": {
+        "width": 36.0,
+        "depth": 32.0,
+        "height": 10.0
+      },
+      "dimensions_ok": true,
+      "ok": true
+    },
+    {
+      "category": "crystals",
+      "name": "CH_Crystals_8471",
+      "recipe": "recipes/crystals.json",
+      "stl": "build/all_035/crystals/CH_Crystals_8471.stl",
+      "bytes": 2355984,
+      "vertices": 23535,
+      "triangles": 47118,
+      "components": 1,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 1975.1196584513757,
+      "dimensions_mm": {
+        "width": 31.504589080810547,
+        "depth": 27.652944564819336,
+        "height": 14.697638511657715
+      },
+      "target_bounds_mm": {
+        "width": 32.0,
+        "depth": 28.0,
+        "height": 28.0
+      },
+      "dimensions_ok": true,
+      "ok": true
+    },
+    {
+      "category": "industrial",
+      "name": "CH_Industrial_8471",
+      "recipe": "recipes/industrial.json",
+      "stl": "build/all_035/industrial/CH_Industrial_8471.stl",
+      "bytes": 2374884,
+      "vertices": 23746,
+      "triangles": 47496,
+      "components": 1,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 1828.1548438788461,
+      "dimensions_mm": {
+        "width": 39.563880920410156,
+        "depth": 34.66355323791504,
+        "height": 8.4242525100708
+      },
+      "target_bounds_mm": {
+        "width": 40.0,
+        "depth": 35.0,
+        "height": 24.0
+      },
+      "dimensions_ok": true,
+      "ok": true
+    },
+    {
+      "category": "alien_organic",
+      "name": "CH_AlienOrganic_8471",
+      "recipe": "recipes/alien_organic.json",
+      "stl": "build/all_035/alien_organic/CH_AlienOrganic_8471.stl",
+      "bytes": 2098484,
+      "vertices": 20980,
+      "triangles": 41968,
+      "components": 1,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 1428.6928237153945,
+      "dimensions_mm": {
+        "width": 35.73226356506348,
+        "depth": 31.524869918823242,
+        "height": 6.345284461975098
+      },
+      "target_bounds_mm": {
+        "width": 36.0,
+        "depth": 32.0,
+        "height": 18.0
+      },
+      "dimensions_ok": true,
+      "ok": true
+    }
+  ]
+}

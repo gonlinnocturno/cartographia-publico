@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "task_id": "roadmap-5.3",
+  "phase": "5.3",
+  "title": "Cartographia Studio MVP: recetas, cola/historial, visor y comparacion tecnica",
+  "owner": "sol",
+  "reviewer": "devsecops-guardian",
+  "base_branch": "main",
+  "branch": "codex/roadmap-5-3-studio-mvp",
+  "worktree": {"path": "../cartographia_worktrees/roadmap-5-3"},
+  "scope": [
+    "orchestrator/static/", "orchestrator/app.py", "tests/test_studio_mvp.py",
+    ".agents/tasks/roadmap-5.3.json", "docs/ROADMAP.md", "docs/TRASPASOS.md",
+    "CHANGELOG.md"
+  ],
+  "judge": [
+    ".venv\\Scripts\\python.exe tools/session_check.py --geometry",
+    ".venv\\Scripts\\python.exe -m unittest discover -s tests"
+  ],
+  "artifacts": ["Studio MVP UI", "history/compare evidence", "test output", "session gate output"],
+  "status": "done",
+  "agents": {
+    "sol": "active writer", "claude-code": "standby", "kimi": "standby",
+    "devsecops-guardian": "read-only reviewer"
+  }
+}

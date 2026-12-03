@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "source_of_truth": "docs/ROADMAP.md",
+  "activation_policy": "select first ready manifest; the team is Claude only (ADR-0014); never launch a non-Anthropic provider",
+  "manifests": [
+    "roadmap-7.3.json",
+    "roadmap-5.1.json",
+    "roadmap-5.2.json",
+    "roadmap-5.3.json",
+    "roadmap-7.4.json",
+    "claude-migration-m1.json"
+  ],
+  "standing_roles": {
+    "devsecops-guardian": {
+      "assigned": "2026-08-07",
+      "model": "claude-devsecops",
+      "surface": ".claude/agents/devsecops-guardian.md",
+      "access": "read_only",
+      "autonomous_start": true,
+      "may_write": false,
+      "may_merge": false,
+      "may_deploy": false,
+      "invoke_before": [
+        "ci",
+        "workflows",
+        "dependencies",
+        "secrets",
+        "permissions",
+        "release"
+      ],
+      "judges_run_by": [
+        "coordinator",
+        "github-actions"
+      ],
+      "decision": "docs/MULTI_AGENT_AUTOMATION.md",
+      "review_after": "a canary corpus of seeded defects in diffs shows a miss, or a Claude-only security incident; a second provider is no longer an option (ADR-0014)"
+    }
+  },
+  "team": {
+    "decision": "docs/adr/0014-equipo-exclusivamente-claude.md",
+    "since": "2026-10-17",
+    "coordinator": "claude-coordinator",
+    "max_concurrent_writers": 2,
+    "writers": [
+      "claude-core-implementer",
+      "claude-studio-implementer",
+      "claude-dcc-specialist"
+    ],
+    "readers": [
+      "claude-quality-reviewer",
+      "claude-devsecops"
+    ],
+    "pre_migration_commit": "d11e3b7"
+  },
+  "retired_providers": {
+    "reason": "decision of the user, 2026-10-17: Claude-only team",
+    "profiles": [
+      "sol-5.6",
+      "opus-4.8",
+      "opus-5-desktop",
+      "opus-5-cloud",
+      "kimi",
+      "deepseek",
+      "qwen",
+      "glm",
+      "grok-headless",
+      "grok",
+      "grok-build-cli",
+      "mistral"
+    ],
+    "history": "manifests marked done keep their original owners as evidence; no new task may name them"
+  }
+}

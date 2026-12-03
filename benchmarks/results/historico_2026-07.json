@@ -1,0 +1,28 @@
+{
+  "note": "Duelos previos a la revisión 2 del benchmark, recodificados en el formato nuevo para que el puntuador los evalúe con los umbrales actuales. Cada uno tuvo un solo intento: por eso salen como insufficient. Se conservan como evidencia histórica, no como veredicto.",
+  "note_harness": "Revisión 3 (2026-08-08): `harness` pasa a campo obligatorio. Los valores de abajo no se han inventado: se leen de la columna 'Superficie' de docs/MODEL_BENCHMARK_LEDGER.md para cada fila. Consecuencia que hay que ver: los dos duelos de categoría B comparan codex-cli contra claude-code, así que además de tener n=1 son comparaciones entre arneses distintos. La conclusión de entonces mezclaba modelo y andamiaje sin decirlo.",
+  "trials": [
+    {"model": "sol-5.6", "category": "B", "task_id": "temple-fracture-solid",
+     "harness": "codex-cli",
+     "passed": true, "score": 1.0, "seconds": 47.75,
+     "judged_by": "sol (score_bits.py build/fracture_sol)",
+     "evidence": "docs/BENCHMARK_FRACTURE.md; 25/25 watertight, recuento exacto"},
+    {"model": "opus-4.8", "category": "B", "task_id": "temple-fracture-solid",
+     "harness": "claude-code",
+     "passed": false, "score": 0.97, "seconds": 51.086,
+     "judged_by": "sol (score_bits.py build/fracture_opus)",
+     "evidence": "docs/BENCHMARK_FRACTURE.md; 32/33 watertight y 33 bits para 25 pedidos"},
+    {"model": "sol-5.6", "category": "C", "task_id": "audit_target-versionado",
+     "harness": "codex-cli",
+     "true_positives": 7, "false_positives": 0, "seeded_defects": 7,
+     "contaminated": true,
+     "judged_by": "opus (clave humana, fixture versionado)",
+     "evidence": "docs/duels/audit_sol.md; fixture en el repo desde 2026-07-24"},
+    {"model": "opus-5-cloud", "category": "C", "task_id": "cross-review-5.2",
+     "harness": "claude-code-web",
+     "true_positives": 1, "false_positives": 0, "seeded_defects": 1,
+     "contaminated": false,
+     "judged_by": "opus (test de regresión ejecutado)",
+     "evidence": "docs/CROSS_REVIEW_2026-08-07.md; timeout que no mataba el árbol de procesos"}
+  ]
+}

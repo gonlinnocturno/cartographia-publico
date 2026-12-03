@@ -1,0 +1,45 @@
+{
+  "schema": "cartographia.mesh-report/2",
+  "name": "CH_Roots_8471",
+  "category": "roots",
+  "seed": 8875,
+  "voxel_mm": 1.0,
+  "source_elements": 24,
+  "vertices": 2166,
+  "triangles": 4328,
+  "dimensions_mm": {
+    "width": 35.0,
+    "depth": 31.0,
+    "height": 4.018807411193848
+  },
+  "target_bounds_mm": {
+    "width": 36,
+    "depth": 32,
+    "height": 12
+  },
+  "components": 1,
+  "watertight": true,
+  "winding_consistent": true,
+  "volume_mm3": 1229.9962466455934,
+  "bounds_ok": true,
+  "exports": [
+    {
+      "format": "stl",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/roots/CH_Roots_8471.stl",
+      "bytes": 216484
+    },
+    {
+      "format": "obj",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/roots/CH_Roots_8471.obj",
+      "bytes": 146258
+    },
+    {
+      "format": "glb",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/roots/CH_Roots_8471.glb",
+      "bytes": 78660
+    }
+  ]
+}

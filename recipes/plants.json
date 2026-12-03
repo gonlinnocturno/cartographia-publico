@@ -1,0 +1,41 @@
+{
+  "schema": "cartographia.recipe/2",
+  "name": "CH_Plants_8471",
+  "category": "plants",
+  "seed": 9077,
+  "bounds_mm": {
+    "width": 32,
+    "depth": 28,
+    "height": 18
+  },
+  "rules": {
+    "clusters": 3,
+    "leaves_per_cluster": 7,
+    "min_leaf_thickness_mm": 0.55
+  },
+  "surface": {
+    "medium_detail_mm": 0.05,
+    "micro_detail_mm": 0.02
+  },
+  "finish": {
+    "voxel_mm": 0.65,
+    "base_thickness_mm": 0.8,
+    "medium_detail_mm": 0.14,
+    "micro_detail_mm": 0.04,
+    "detail_scale_mm": 2.4,
+    "micro_scale_mm": 0.8,
+    "flat_bottom": true,
+    "single_shell": true,
+    "max_triangles": 600000,
+    "morphology_close": 1
+  },
+  "output": {
+    "directory": "build/plants",
+    "formats": [
+      "stl",
+      "obj",
+      "glb",
+      "plan"
+    ]
+  }
+}

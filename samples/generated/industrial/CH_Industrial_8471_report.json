@@ -1,0 +1,45 @@
+{
+  "schema": "cartographia.mesh-report/2",
+  "name": "CH_Industrial_8471",
+  "category": "industrial",
+  "seed": 9582,
+  "voxel_mm": 1.0,
+  "source_elements": 18,
+  "vertices": 3952,
+  "triangles": 7908,
+  "dimensions_mm": {
+    "width": 39.0,
+    "depth": 34.0,
+    "height": 9.018806457519531
+  },
+  "target_bounds_mm": {
+    "width": 40,
+    "depth": 35,
+    "height": 24
+  },
+  "components": 1,
+  "watertight": true,
+  "winding_consistent": true,
+  "volume_mm3": 2080.0283752512273,
+  "bounds_ok": true,
+  "exports": [
+    {
+      "format": "stl",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/industrial/CH_Industrial_8471.stl",
+      "bytes": 395484
+    },
+    {
+      "format": "obj",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/industrial/CH_Industrial_8471.obj",
+      "bytes": 272751
+    },
+    {
+      "format": "glb",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/industrial/CH_Industrial_8471.glb",
+      "bytes": 143052
+    }
+  ]
+}

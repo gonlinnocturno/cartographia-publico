@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "task_id": "claude-migration-m1",
+  "phase": "M1",
+  "title": "Migrar el flujo de agentes a un equipo exclusivamente Claude (ADR-0014)",
+  "owner": "claude-coordinator",
+  "reviewer": "claude-quality-reviewer",
+  "base_branch": "main",
+  "branch": "claude/m1-equipo-claude",
+  "worktree": {"path": "../cartographia_worktrees/claude-m1-equipo-claude"},
+  "scope": [
+    "docs/", "CLAUDE.md", "AGENTS.md", "CHANGELOG.md",
+    "tools/model_behavior.py", "tools/agent_coordinator.py", "tools/agent_reactions.py",
+    "tools/agent_frontmatter.py", "tools/guard_writer.py", "tools/session_check.py",
+    ".claude/", ".agents/tasks/", ".github/CODEOWNERS",
+    "tests/test_claude_only_flow.py", "tests/test_guard_writer.py",
+    "tests/test_model_behavior.py", "tests/test_devsecops_assignment.py",
+    "tests/test_agent_coordinator.py", "tests/test_agent_reactions.py", "tests/test_model_behavior_ci.py", "tests/test_agents_check.py",
+    ".gitignore",
+    "PROMPT_INICIAL_CODEX.md", "CODEX_HANDOFF.md"
+  ],
+  "judge": [
+    ".venv\\Scripts\\python.exe -m unittest discover -s tests",
+    ".venv\\Scripts\\python.exe tools/session_check.py --geometry"
+  ],
+  "artifacts": [
+    "docs/adr/0014-equipo-exclusivamente-claude.md",
+    "docs/PROMPTS_SUSTITUIDOS_2026-10-17.md",
+    ".claude/agents/ (core-implementer, studio-implementer, dcc-specialist, quality-reviewer)",
+    "tools/guard_writer.py and its tests",
+    "docs/TRASPASOS.md handoff block"
+  ],
+  "status": "done",
+  "agents": {
+    "claude-coordinator": "active writer",
+    "devsecops-guardian": "read-only auditor (design audited 2026-10-17)",
+    "claude-quality-reviewer": "read-only reviewer"
+  }
+}

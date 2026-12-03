@@ -1,0 +1,26 @@
+{
+  "name": "Cartographia Universal Generator",
+  "version": "5.1.0",
+  "categories": [
+    "alien_organic",
+    "bones",
+    "cactus",
+    "coral",
+    "crystals",
+    "fungi",
+    "industrial",
+    "plants",
+    "rock_formation",
+    "roots",
+    "temple_ruins",
+    "terrain"
+  ],
+  "entrypoint": "python -m cartographia_generator",
+  "sample_directory": "samples/generated",
+  "runtime_dependencies": [
+    "numpy",
+    "scipy",
+    "scikit-image",
+    "trimesh"
+  ]
+}

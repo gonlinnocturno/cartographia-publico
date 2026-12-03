@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cartographia.recipe/2",
+  "title": "Cartographia recipe",
+  "type": "object",
+  "required": ["name", "category", "seed", "bounds_mm"],
+  "properties": {
+    "name": {"type": "string", "minLength": 1},
+    "category": {
+      "enum": ["rock_formation", "temple_ruins", "terrain", "roots", "fungi", "plants", "cactus", "coral", "bones", "crystals", "industrial", "alien_organic"]
+    },
+    "seed": {"type": "integer"},
+    "bounds_mm": {
+      "type": "object",
+      "required": ["width", "depth", "height"],
+      "properties": {
+        "width": {"type": "number", "exclusiveMinimum": 0},
+        "depth": {"type": "number", "exclusiveMinimum": 0},
+        "height": {"type": "number", "exclusiveMinimum": 0}
+      }
+    },
+    "rules": {"type": "object"},
+    "surface": {"type": "object"},
+    "finish": {"type": "object"},
+    "instances": {"type": "array"},
+    "output": {"type": "object"}
+  }
+}

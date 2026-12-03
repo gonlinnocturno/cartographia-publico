@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cartographia · Orquestador de Pipeline</title>
+<style>
+  :root{--bg:#14171c;--pan:#1b1f26;--ln:#2a2f38;--ink:#e7e3d8;--dim:#9aa0aa;--amber:#d9a441;--ok:#5cb87a;--err:#d06666;--run:#5a9bd4}
+  *{box-sizing:border-box}
+  body{margin:0;font:14px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--ink);display:grid;grid-template-columns:380px 1fr;height:100vh}
+  header{grid-column:1/3;padding:10px 16px;border-bottom:1px solid var(--ln);display:flex;align-items:center;gap:12px}
+  header b{color:var(--amber);letter-spacing:.5px}
+  .chip{font-size:11px;color:var(--dim);border:1px solid var(--ln);border-radius:10px;padding:2px 8px}
+  .chip.on{color:var(--ok);border-color:var(--ok)}
+  .chip.off{color:var(--err);border-color:var(--err)}
+  aside{border-right:1px solid var(--ln);padding:14px;overflow:auto}
+  main{position:relative;overflow:hidden}
+  label{display:block;font-size:12px;color:var(--dim);margin:10px 0 3px}
+  select,input,textarea{width:100%;background:var(--pan);border:1px solid var(--ln);color:var(--ink);border-radius:6px;padding:7px}
+  textarea{font-family:ui-monospace,monospace;font-size:12px;min-height:150px}
+  .row{display:flex;gap:8px}.row>*{flex:1}
+  button{background:var(--amber);color:#1a1a1a;border:0;border-radius:6px;padding:10px;font-weight:600;cursor:pointer;width:100%;margin-top:12px}
+  button:disabled{opacity:.5;cursor:default}
+  .tgl{display:flex;gap:14px;margin-top:6px}
+  .tgl label{display:flex;align-items:center;gap:6px;margin:0;color:var(--ink);cursor:pointer}
+  .tgl input{width:auto}
+  .stages{margin-top:14px;border-top:1px solid var(--ln);padding-top:10px}
+  .stage{display:flex;align-items:center;gap:8px;padding:6px 0;font-size:13px}
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--ln);flex:none}
+  .stage.running .dot{background:var(--run);animation:pulse 1s infinite}
+  .stage.done .dot{background:var(--ok)}
+  .stage.error .dot{background:var(--err)}
+  .stage.skipped .dot{background:var(--amber)}
+  .stage small{color:var(--dim);margin-left:auto;font-size:11px}
+  @keyframes pulse{50%{opacity:.35}}
+  #log{margin-top:10px;font-family:ui-monospace,monospace;font-size:11px;color:var(--dim);max-height:150px;overflow:auto;white-space:pre-wrap}
+  .history{margin-top:14px;border-top:1px solid var(--ln);padding-top:10px}
+  .history h3,.compare h3{font-size:13px;margin:0 0 8px;color:var(--amber)}
+  .history-list{max-height:180px;overflow:auto}
+  .history-item{border:1px solid var(--ln);border-radius:5px;padding:6px;margin:5px 0;font-size:11px;cursor:pointer}
+  .history-item:hover{border-color:var(--amber)}
+  .history-item small{display:block;color:var(--dim)}
+  .compare{margin-top:10px;padding-top:10px;border-top:1px solid var(--ln)}
+  .compare select{font-size:11px;margin:3px 0}
+  #compare-output{font-size:11px;color:var(--dim);white-space:pre-wrap;margin-top:6px}
+  .metric-ok{color:var(--ok)}
+  .metric-bad{color:var(--err)}
+  #view{width:100%;height:100%;display:block}
+  .empty{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--dim);flex-direction:column;gap:8px}
+</style>
+</head>
+<body>
+<header>
+  <b>CARTOGRAPHIA</b> <span>Orquestador de pipeline</span>
+  <span class="chip" id="c-blender">Blender: ?</span>
+  <span class="chip" id="c-unreal">Unreal: ?</span>
+</header>
+
+<aside>
+  <label>Categoría</label>
+  <select id="category">
+    <option>rock_formation</option><option>temple_ruins</option><option>terrain</option>
+    <option>roots</option><option>fungi</option><option>plants</option><option>cactus</option>
+    <option>coral</option><option>bones</option><option>crystals</option>
+    <option>industrial</option><option>alien_organic</option>
+  </select>
+  <div class="row">
+    <div><label>Semilla</label><input id="seed" type="number" value="8471"></div>
+    <div><label>Ancho mm</label><input id="w" type="number" value="60"></div>
+  </div>
+  <div class="row">
+    <div><label>Fondo mm</label><input id="d" type="number" value="50"></div>
+    <div><label>Alto mm</label><input id="h" type="number" value="34"></div>
+  </div>
+  <label>Destinos del pipeline</label>
+  <div class="tgl">
+    <label><input type="checkbox" id="t-blender" checked> Blender (malla)</label>
+    <label><input type="checkbox" id="t-unreal" checked> Unreal (ver)</label>
+  </div>
+  <label>Receta (editable)</label>
+  <textarea id="recipe"></textarea>
+  <button id="go">Generar y enviar al pipeline</button>
+
+  <div class="stages" id="stages" hidden>
+    <div class="stage" data-s="core"><span class="dot"></span> Núcleo procedural <small></small></div>
+    <div class="stage" data-s="blender"><span class="dot"></span> Blender <small></small></div>
+    <div class="stage" data-s="unreal"><span class="dot"></span> Unreal <small></small></div>
+  </div>
+  <div id="log"></div>
+  <section class="history">
+    <h3>Cola e historial</h3>
+    <div id="history-list">Cargando trabajos...</div>
+    <div class="compare">
+      <h3>Comparar variantes</h3>
+      <select id="compare-a"><option value="">Variante A</option></select>
+      <select id="compare-b"><option value="">Variante B</option></select>
+      <div id="compare-output">Selecciona dos trabajos terminados.</div>
+    </div>
+  </section>
+</aside>
+
+<main>
+  <canvas id="view"></canvas>
+  <div class="empty" id="empty"><div>Sin previsualización todavía</div><div style="font-size:12px">Genera una pieza para verla aquí</div></div>
+</main>
+
+<script type="importmap">
+{"imports":{"three":"./vendor/three/build/three.module.min.js?v=0.185.1"}}
+</script>
+<script type="module">
+import * as THREE from "./vendor/three/build/three.module.min.js?v=0.185.1";
+import {OrbitControls} from "./vendor/three/examples/jsm/controls/OrbitControls.js";
+import {GLTFLoader} from "./vendor/three/examples/jsm/loaders/GLTFLoader.js";
+
+const $ = s => document.querySelector(s);
+
+// Receta activa sincronizada con los campos. El catálogo conserva los
+// parámetros específicos de cada categoría; los controles solo actualizan
+// semilla y límites sin reemplazar rules/surface/finish.
+function baseRecipe(){
+  return {
+    name: null,
+    category: $("#category").value,
+    seed: +$("#seed").value,
+    bounds_mm: {width:+$("#w").value, depth:+$("#d").value, height:+$("#h").value},
+    rules: {}, surface: {}, finish: {},
+    output: {directory: "build/orchestrated", formats: ["stl","glb"]}
+  };
+}
+function recipeFromEditor(){
+  try{return JSON.parse($("#recipe").value);}catch{return baseRecipe();}
+}
+function syncRecipeFields(){
+  const recipe=recipeFromEditor();
+  recipe.category=$("#category").value;
+  recipe.seed=+$("#seed").value;
+  recipe.bounds_mm={width:+$("#w").value,depth:+$("#d").value,height:+$("#h").value};
+  $("#recipe").value=JSON.stringify(recipe,null,2);
+}
+function applyCatalogRecipe(item){
+  const recipe=JSON.parse(JSON.stringify(item.recipe));
+  $("#seed").value=recipe.seed;
+  $("#w").value=recipe.bounds_mm.width;
+  $("#d").value=recipe.bounds_mm.depth;
+  $("#h").value=recipe.bounds_mm.height;
+  $("#recipe").value=JSON.stringify(recipe,null,2);
+}
+["seed","w","d","h"].forEach(id=>$("#"+id).addEventListener("input",syncRecipeFields));
+$("#recipe").value=JSON.stringify(baseRecipe(),null,2);
+
+function escapeHtml(value){ return String(value).replace(/[&<>\"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c])); }
+let catalogByCategory=new Map();
+async function loadCatalog(){
+  const response=await fetch("/api/recipes");
+  if(!response.ok) return;
+  const data=await response.json();
+  const select=$("#category");
+  select.innerHTML="";
+  catalogByCategory=new Map(data.items.map(item=>[item.category,item]));
+  data.items.forEach(item=>{ const option=document.createElement("option"); option.value=item.category; option.textContent=item.category; select.appendChild(option); });
+  const initial=catalogByCategory.get("rock_formation")||data.items[0];
+  if(initial){select.value=initial.category;applyCatalogRecipe(initial);}
+}
+$("#category").addEventListener("change",()=>{
+  const item=catalogByCategory.get($("#category").value);
+  if(item)applyCatalogRecipe(item);else syncRecipeFields();
+});
+
+let historyItems=[];
+function renderHistory(items){
+  historyItems=items;
+  const list=$("#history-list");
+  list.innerHTML=items.length ? items.map(item=>{
+    const metrics=item.metrics||{};
+    const geometry=metrics.watertight===true?"watertight":metrics.watertight===false?"no watertight":"sin medir";
+    const triangles=metrics.triangles==null?"—":metrics.triangles;
+    return `<div class="history-item" data-job="${escapeHtml(item.id)}"><b>${escapeHtml(item.name||item.id)}</b> · ${escapeHtml(item.state)}<small>${escapeHtml(item.id)} · ${triangles} triángulos · ${geometry}</small></div>`;
+  }).join("") : "No hay trabajos todavía.";
+  list.querySelectorAll(".history-item").forEach(el=>{
+    const item=items.find(candidate=>candidate.id===el.dataset.job);
+    if(item?.preview_glb)el.onclick=()=>loadPreview(`/api/jobs/${el.dataset.job}/preview`);
+  });
+  const comparable=items.filter(item=>item.state==="succeeded"&&item.metrics?.triangles!=null);
+  ["compare-a","compare-b"].forEach(id=>{
+    const select=$("#"+id), current=select.value;
+    select.innerHTML='<option value="">Selecciona variante</option>' + comparable.map(item=>`<option value="${escapeHtml(item.id)}">${escapeHtml(item.name||item.id)}</option>`).join("");
+    if(comparable.some(item=>item.id===current)) select.value=current;
+  });
+}
+async function loadHistory(){
+  const response=await fetch("/api/jobs?limit=30");
+  if(response.ok) renderHistory((await response.json()).items||[]);
+}
+async function refreshCompare(){
+  const a=$("#compare-a").value, b=$("#compare-b").value;
+  if(!a||!b||a===b){ $("#compare-output").textContent="Selecciona dos trabajos distintos terminados."; return; }
+  const response=await fetch(`/api/compare?ids=${encodeURIComponent(a+","+b)}`);
+  if(!response.ok){ $("#compare-output").textContent="No se pudo comparar."; return; }
+  const data=await response.json(), rows=data.deltas_from_baseline||[];
+  $("#compare-output").textContent=rows.map(row=>`${row.id}: Δ triángulos ${row.triangles_delta ?? "n/a"}; Δ volumen ${row.volume_mm3_delta ?? "n/a"} mm³`).join("\n");
+}
+$("#compare-a").onchange=refreshCompare; $("#compare-b").onchange=refreshCompare;
+loadCatalog().catch(()=>{}); loadHistory().catch(()=>{});
+
+// salud del backend
+fetch("/api/health").then(r=>r.json()).then(h=>{
+  const b=$("#c-blender"); b.textContent = "Blender: " + (h.blender? "OK":"no encontrado");
+  b.className = "chip " + (h.blender?"on":"off");
+  const u=$("#c-unreal"); u.textContent = "Unreal: " + (h.unreal_alive?"conectado":"cerrado");
+  u.className = "chip " + (h.unreal_alive?"on":"off");
+});
+
+// three.js
+const canvas=$("#view");
+const renderer=new THREE.WebGLRenderer({canvas,antialias:true});
+const scene=new THREE.Scene(); scene.background=new THREE.Color(0x14171c);
+const cam=new THREE.PerspectiveCamera(45,1,0.01,5000); cam.position.set(90,70,110);
+const ctrl=new OrbitControls(cam,canvas); ctrl.enableDamping=true;
+scene.add(new THREE.HemisphereLight(0xffffff,0x30302a,1.1));
+const sun=new THREE.DirectionalLight(0xfff0dd,2.0); sun.position.set(60,120,40); scene.add(sun);
+const grid=new THREE.GridHelper(200,20,0x2a2f38,0x2a2f38); scene.add(grid);
+let current=null;
+function resize(){const w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();}
+new ResizeObserver(resize).observe(canvas); resize();
+(function loop(){requestAnimationFrame(loop);ctrl.update();renderer.render(scene,cam);})();
+
+const loader=new GLTFLoader();
+function loadPreview(url){
+  loader.load(url+"?t="+Date.now(),g=>{
+    if(current) scene.remove(current);
+    current=g.scene; scene.add(current);
+    const box=new THREE.Box3().setFromObject(current);
+    const c=box.getCenter(new THREE.Vector3()), s=box.getSize(new THREE.Vector3());
+    current.position.sub(c); current.position.y += s.y/2;
+    const r=Math.max(s.x,s.y,s.z)||40; cam.position.set(r*1.6,r*1.3,r*1.9); ctrl.target.set(0,s.y/2,0);
+    $("#empty").hidden=true;
+  }, undefined, e=>console.warn("preview:",e));
+}
+
+function setStage(name,status,detail){
+  const el=document.querySelector(`.stage[data-s="${name}"]`);
+  if(!el) return;
+  el.className="stage "+status;
+  if(detail!==undefined) el.querySelector("small").textContent=detail;
+}
+
+$("#go").onclick=async()=>{
+  let recipe;
+  try{ recipe=JSON.parse($("#recipe").value); }catch{ alert("Receta JSON inválida"); return; }
+  const targets=[]; if($("#t-blender").checked)targets.push("blender"); if($("#t-unreal").checked)targets.push("unreal");
+  $("#go").disabled=true; $("#stages").hidden=false; $("#log").textContent="";
+  ["core","blender","unreal"].forEach(s=>setStage(s,"",""));
+  const r=await fetch("/api/jobs",{method:"POST",headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({recipe,targets})});
+  const {job_id}=await r.json();
+  const es=new EventSource(`/api/jobs/${job_id}/stream`);
+  es.onmessage=ev=>{
+    const e=JSON.parse(ev.data);
+    if(e.stage==="core"&&e.status==="done"){ setStage("core","done","✓"); loadPreview(`/api/jobs/${job_id}/preview`); }
+    else if(e.stage==="core") setStage("core","running","…");
+    if(e.stage==="blender"){
+      if(e.status==="running") setStage("blender","running","…");
+      else if(e.status==="done") setStage("blender","done","✓");
+      else if(e.status==="error") setStage("blender","error","✗ "+(e.detail||e.returncode||""));
+      else if(e.status==="log"){ const l=$("#log"); l.textContent+=e.line+"\n"; l.scrollTop=l.scrollHeight; }
+    }
+    if(e.stage==="unreal"){
+      if(e.status==="running") setStage("unreal","running","…");
+      else if(e.status==="ok"||e.status==="done") setStage("unreal","done","✓ en el nivel");
+      else if(e.status==="skipped") setStage("unreal","skipped","editor cerrado");
+      else if(e.status==="error") setStage("unreal","error","✗");
+    }
+    if(e.stage==="pipeline"&&(e.status==="done"||e.status==="error")){ $("#go").disabled=false; es.close(); loadHistory().catch(()=>{}); }
+  };
+  es.onerror=()=>{ $("#go").disabled=false; es.close(); };
+};
+</script>
+</body>
+</html>

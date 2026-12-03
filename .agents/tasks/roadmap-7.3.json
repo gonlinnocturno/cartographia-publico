@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "task_id": "roadmap-7.3",
+  "phase": "7.3",
+  "title": "Ramas/worktrees aislados y manifiesto máquina-legible por tarea",
+  "owner": "sol",
+  "reviewer": "devsecops-guardian",
+  "base_branch": "main",
+  "branch": "codex/roadmap-7-3-task-manifests",
+  "worktree": {"path": "../cartographia_worktrees/roadmap-7-3"},
+  "scope": [
+    "tools/task_manifest.py", "tools/phase_start.py", ".agents/tasks/roadmap-7.3.json",
+    ".agents/tasks/queue.json", "tests/test_phase_start.py", "tools/hooks/pre-push",
+    "tools/session_check.py",
+    "docs/MULTI_AGENT_AUTOMATION.md",
+    "docs/SESSION_PROTOCOL.md", "docs/MODEL_REGISTRY.md", "docs/ROADMAP.md",
+    "docs/TRASPASOS.md", "CODEX_HANDOFF.md", "CHANGELOG.md"
+  ],
+  "judge": [
+    ".venv\\Scripts\\python.exe tools/session_check.py --geometry",
+    ".venv\\Scripts\\python.exe -m unittest discover -s tests"
+  ],
+  "artifacts": ["validated task manifest", "isolated worktree plan", "test output", "session gate output"],
+  "status": "done",
+  "agents": {
+    "sol": "active writer", "claude-code": "standby", "kimi": "standby",
+    "devsecops-guardian": "read-only reviewer"
+  }
+}

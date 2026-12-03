@@ -1,0 +1,45 @@
+{
+  "schema": "cartographia.mesh-report/2",
+  "name": "CH_Coral_8471",
+  "category": "coral",
+  "seed": 9279,
+  "voxel_mm": 1.0,
+  "source_elements": 45,
+  "vertices": 3222,
+  "triangles": 6440,
+  "dimensions_mm": {
+    "width": 35.0358772277832,
+    "depth": 31.033827781677246,
+    "height": 21.00974464416504
+  },
+  "target_bounds_mm": {
+    "width": 36,
+    "depth": 32,
+    "height": 28
+  },
+  "components": 1,
+  "watertight": true,
+  "winding_consistent": true,
+  "volume_mm3": 1749.555749603347,
+  "bounds_ok": true,
+  "exports": [
+    {
+      "format": "stl",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/coral/CH_Coral_8471.stl",
+      "bytes": 322084
+    },
+    {
+      "format": "obj",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/coral/CH_Coral_8471.obj",
+      "bytes": 221090
+    },
+    {
+      "format": "glb",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/coral/CH_Coral_8471.glb",
+      "bytes": 116704
+    }
+  ]
+}

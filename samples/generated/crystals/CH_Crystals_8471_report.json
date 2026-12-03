@@ -1,0 +1,45 @@
+{
+  "schema": "cartographia.mesh-report/2",
+  "name": "CH_Crystals_8471",
+  "category": "crystals",
+  "seed": 9481,
+  "voxel_mm": 1.0,
+  "source_elements": 9,
+  "vertices": 3070,
+  "triangles": 6136,
+  "dimensions_mm": {
+    "width": 31.0,
+    "depth": 27.0,
+    "height": 20.998783111572266
+  },
+  "target_bounds_mm": {
+    "width": 32,
+    "depth": 28,
+    "height": 28
+  },
+  "components": 1,
+  "watertight": true,
+  "winding_consistent": true,
+  "volume_mm3": 2768.14042367463,
+  "bounds_ok": true,
+  "exports": [
+    {
+      "format": "stl",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/crystals/CH_Crystals_8471.stl",
+      "bytes": 306884
+    },
+    {
+      "format": "obj",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/crystals/CH_Crystals_8471.obj",
+      "bytes": 209777
+    },
+    {
+      "format": "glb",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/crystals/CH_Crystals_8471.glb",
+      "bytes": 111208
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "version": "5.1.0",
+  "status": "passed_with_dcc_and_physical_print_pending",
+  "date": "2026-07-22",
+  "checks": {
+    "python_compileall": true,
+    "pip_check": true,
+    "unit_tests": {
+      "passed": 7,
+      "run": 7,
+      "failures": 0,
+      "errors": 0
+    },
+    "candidate_seeds_deterministic": true,
+    "candidate_selection_deterministic": true,
+    "candidate_selection_cli": true,
+    "blender_runtime": "pending: no ejecutado",
+    "houdini_runtime": "pending: no ejecutado",
+    "unreal_runtime": "pending: no ejecutado",
+    "physical_resin_print": "pending: no realizada"
+  },
+  "selection": {
+    "recipe": "recipes/rock_formation.json",
+    "candidate_count": 20,
+    "eligible_count": 20,
+    "selected_count": 5,
+    "evaluation_voxel_mm": 0.8,
+    "final_voxel_mm": 0.35,
+    "output": "build/rock_selection",
+    "elapsed_seconds": 17.5,
+    "selected": [
+      {
+        "rank": 1,
+        "candidate_index": 18,
+        "seed": 3074622176,
+        "quality_score": 96.392792,
+        "diversity_distance": 1.0,
+        "triangles": 51000,
+        "dimensions_mm": [31.508142471313477, 27.68115520477295, 15.409463718533516],
+        "components": 1,
+        "watertight": true,
+        "bounds_ok": true,
+        "exports_ok": true
+      },
+      {
+        "rank": 2,
+        "candidate_index": 14,
+        "seed": 809858497,
+        "quality_score": 88.617031,
+        "diversity_distance": 0.586917,
+        "triangles": 41414,
+        "dimensions_mm": [31.526659965515137, 27.669596672058105, 11.185324504971504],
+        "components": 1,
+        "watertight": true,
+        "bounds_ok": true,
+        "exports_ok": true
+      },
+      {
+        "rank": 3,
+        "candidate_index": 1,
+        "seed": 603661209,
+        "quality_score": 93.530149,
+        "diversity_distance": 0.384728,
+        "triangles": 46296,
+        "dimensions_mm": [31.527297973632812, 27.835655212402344, 13.335100010037422],
+        "components": 1,
+        "watertight": true,
+        "bounds_ok": true,
+        "exports_ok": true
+      },
+      {
+        "rank": 4,
+        "candidate_index": 16,
+        "seed": 2148941146,
+        "quality_score": 92.843791,
+        "diversity_distance": 0.380914,
+        "triangles": 45248,
+        "dimensions_mm": [31.532368659973145, 27.670742988586426, 14.474325016140938],
+        "components": 1,
+        "watertight": true,
+        "bounds_ok": true,
+        "exports_ok": true
+      },
+      {
+        "rank": 5,
+        "candidate_index": 4,
+        "seed": 3774697419,
+        "quality_score": 95.684252,
+        "diversity_distance": 0.265342,
+        "triangles": 51758,
+        "dimensions_mm": [31.505080223083496, 27.82474136352539, 14.819150760769844],
+        "components": 1,
+        "watertight": true,
+        "bounds_ok": true,
+        "exports_ok": true
+      }
+    ]
+  },
+  "notes": [
+    "scikit-image 0.26 emite DeprecationWarning internos con NumPy 2.5 durante marching cubes.",
+    "El proxy de grosor medio no sustituye un análisis local de grosor mínimo.",
+    "No se afirma validación en DCC ni impresión física."
+  ]
+}

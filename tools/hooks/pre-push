@@ -1,0 +1,44 @@
+#!/bin/sh
+# Hook pre-push: corre el gate de sesión antes de permitir el push.
+# Si el gate sale ROJO, el push se aborta. Así ninguna IA sube algo roto.
+#
+# Instalación (una vez por copia local):
+#   git config core.hooksPath tools/hooks
+#
+# Usa el Python del .venv si existe (tiene las deps); si no, python del PATH.
+# Corre el gate estándar (compile + tests): rápido y suficiente para bloquear
+# regresiones. La validación pesada (--geometry / --dcc) la hace el CI y Opus.
+
+repo_root=$(git rev-parse --show-toplevel)
+primary_root=""
+while IFS= read -r worktree_line; do
+  case "$worktree_line" in
+    worktree\ *) primary_root=${worktree_line#worktree }; break ;;
+  esac
+done <<EOF
+$(git worktree list --porcelain)
+EOF
+if [ -x "$repo_root/.venv/Scripts/python.exe" ]; then
+  PY="$repo_root/.venv/Scripts/python.exe"
+elif [ -x "$repo_root/.venv/bin/python" ]; then
+  PY="$repo_root/.venv/bin/python"
+elif [ -x "$primary_root/.venv/Scripts/python.exe" ]; then
+  PY="$primary_root/.venv/Scripts/python.exe"
+elif [ -x "$primary_root/.venv/bin/python" ]; then
+  PY="$primary_root/.venv/bin/python"
+else
+  PY="python"
+fi
+
+echo "[pre-push] gate de sesión…"
+# A worktree normally has no copied .venv. Keep the source package importable so
+# the hook runs the same test gate as session_check.py in the primary checkout.
+PYTHONPATH="$repo_root/src${PYTHONPATH:+;$PYTHONPATH}" \
+  "$PY" "$repo_root/tools/session_check.py"
+if [ $? -ne 0 ]; then
+  echo "[pre-push] GATE ROJO — push abortado. Arregla el gate y reintenta."
+  echo "           (para saltarlo excepcionalmente: git push --no-verify)"
+  exit 1
+fi
+echo "[pre-push] gate verde — push permitido."
+exit 0

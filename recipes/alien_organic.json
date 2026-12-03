@@ -1,0 +1,42 @@
+{
+  "schema": "cartographia.recipe/2",
+  "name": "CH_AlienOrganic_8471",
+  "category": "alien_organic",
+  "seed": 9683,
+  "bounds_mm": {
+    "width": 36,
+    "depth": 32,
+    "height": 18
+  },
+  "rules": {
+    "blobs": 5,
+    "tentacles": 5,
+    "eggs": 3,
+    "pores": 8
+  },
+  "surface": {
+    "medium_detail_mm": 0.15,
+    "micro_detail_mm": 0.05
+  },
+  "finish": {
+    "voxel_mm": 0.65,
+    "base_thickness_mm": 0.8,
+    "medium_detail_mm": 0.14,
+    "micro_detail_mm": 0.04,
+    "detail_scale_mm": 2.4,
+    "micro_scale_mm": 0.8,
+    "flat_bottom": true,
+    "single_shell": true,
+    "max_triangles": 600000,
+    "morphology_close": 1
+  },
+  "output": {
+    "directory": "build/alien_organic",
+    "formats": [
+      "stl",
+      "obj",
+      "glb",
+      "plan"
+    ]
+  }
+}

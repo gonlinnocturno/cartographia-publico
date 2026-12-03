@@ -1,0 +1,45 @@
+{
+  "schema": "cartographia.mesh-report/2",
+  "name": "CH_Terrain_8471",
+  "category": "terrain",
+  "seed": 8774,
+  "voxel_mm": 1.0,
+  "source_elements": 8,
+  "vertices": 2304,
+  "triangles": 4604,
+  "dimensions_mm": {
+    "width": 31.014145851135254,
+    "depth": 31.02753448486328,
+    "height": 3.0113096237182617
+  },
+  "target_bounds_mm": {
+    "width": 32,
+    "depth": 32,
+    "height": 6
+  },
+  "components": 1,
+  "watertight": true,
+  "winding_consistent": true,
+  "volume_mm3": 1787.9944051824793,
+  "bounds_ok": true,
+  "exports": [
+    {
+      "format": "stl",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/terrain/CH_Terrain_8471.stl",
+      "bytes": 230284
+    },
+    {
+      "format": "obj",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/terrain/CH_Terrain_8471.obj",
+      "bytes": 156434
+    },
+    {
+      "format": "glb",
+      "ok": true,
+      "path": "/tmp/cg5_final_batch/terrain/CH_Terrain_8471.glb",
+      "bytes": 83684
+    }
+  ]
+}

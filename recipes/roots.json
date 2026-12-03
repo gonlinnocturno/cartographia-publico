@@ -1,0 +1,41 @@
+{
+  "schema": "cartographia.recipe/2",
+  "name": "CH_Roots_8471",
+  "category": "roots",
+  "seed": 8875,
+  "bounds_mm": {
+    "width": 36,
+    "depth": 32,
+    "height": 12
+  },
+  "rules": {
+    "main_branches": 5,
+    "branch_depth": 2,
+    "radius_mm": 1.25
+  },
+  "surface": {
+    "medium_detail_mm": 0.15,
+    "micro_detail_mm": 0.04
+  },
+  "finish": {
+    "voxel_mm": 0.65,
+    "base_thickness_mm": 0.8,
+    "medium_detail_mm": 0.14,
+    "micro_detail_mm": 0.04,
+    "detail_scale_mm": 2.4,
+    "micro_scale_mm": 0.8,
+    "flat_bottom": true,
+    "single_shell": true,
+    "max_triangles": 600000,
+    "morphology_close": 1
+  },
+  "output": {
+    "directory": "build/roots",
+    "formats": [
+      "stl",
+      "obj",
+      "glb",
+      "plan"
+    ]
+  }
+}

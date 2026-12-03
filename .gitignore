@@ -1,0 +1,69 @@
+# --- salidas generadas (se regeneran con el generador, no van al repo) ---
+build/
+out/
+stl_out/
+visual/
+catalogo/
+*.log
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# --- Blender ---
+*.blend1
+*.blend2
+
+# --- Houdini ---
+*.hiplc.bak
+*.hip.bak
+backup/
+
+# --- Unreal (si algún día metes el proyecto UE aquí) ---
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+
+# --- modelos fuente de terceros para fracturar (licencias variables, no versionar) ---
+# La carpeta y su README sí; los modelos en sí no.
+assets/masters/_source/*
+!assets/masters/_source/.gitkeep
+!assets/masters/_source/README.md
+
+# --- secretos: nunca versionar (el proyecto usa MESHY_API_KEY y similares) ---
+# Gitleaks en CI los detecta, pero eso ya es tarde: esto lo evita antes.
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+*credentials*.json
+
+# --- sistema ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# NOTA: samples/ SÍ se versiona a propósito — son las muestras de referencia
+# verificadas (STL/GLB/OBJ) que sirven de comparación entre versiones.
+# Si algún día pesan demasiado, se migran a Git LFS en vez de ignorarse.
+
+# Permisos de tarea: efímeros, nunca versionados salvo los activos.
+.agents/claims/*.json
+
+# Ajustes locales de Claude Code (pueden traer reglas allow amplias)
+.claude/settings.local.json
+
+# Worktrees efimeros de los subagentes escritores de Claude Code
+.claude/worktrees/

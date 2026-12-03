@@ -1,0 +1,43 @@
+{
+    "schema_version":  1,
+    "task_id":  "roadmap-7.4",
+    "phase":  "7.4",
+    "title":  "Agent Control Plane: safe agent coordination",
+    "owner":  "sol",
+    "base_branch":  "main",
+    "branch":  "codex/roadmap-7-4-agent-control-plane",
+    "worktree":  {
+                     "path":  "../cartographia_worktrees/roadmap-7-4"
+                 },
+    "scope":  [
+                  "tools/agent_coordinator.py",
+                  "tools/agent_reactions.py",
+                  "tests/test_agent_coordinator.py",
+                  "tests/test_agent_reactions.py",
+                  "docs/AGENT_COORDINATOR.md",
+                  "tools/model_behavior.py",
+                  "docs/MODEL_REGISTRY.md",
+                  "docs/ROADMAP.md",
+                  "CHANGELOG.md",
+                  "docs/TRASPASOS.md",
+                  ".agents/tasks/roadmap-7.4.json",
+                  ".agents/tasks/roadmap-5.3.json",
+                  ".agents/tasks/queue.json"
+              ],
+    "judge":  [
+                  "python -m unittest tests.test_agent_coordinator -v",
+                  "python tools/session_check.py"
+              ],
+    "artifacts":  [
+                      "build/agent_runs/\u003crun-id\u003e/report.json",
+                      "build/agent_runs/\u003crun-id\u003e/summary.md"
+                  ],
+    "status":  "done",
+    "agents":  {
+                   "sol":  "writer/coordinator",
+                   "grok-build-cli":  "candidate external worker",
+                   "devsecops-guardian":  "read-only reviewer",
+                   "claude-code-opus":  "read-only architect",
+                   "kimi":  "read-only reviewer"
+               }
+}
